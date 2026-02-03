@@ -1,0 +1,25 @@
+{
+  "config": {
+    "FIXED_URLS_COUNT": 200,
+    "RANDOM_URLS_COUNT": 300,
+    "MIN_WORDS_PER_PAGE": 200,
+    "CHUNK_SIZE": 300,
+    "CHUNK_OVERLAP": 50,
+    "TOP_K_DENSE": 10,
+    "TOP_K_SPARSE": 10,
+    "TOP_N_FINAL": 5,
+    "RRF_K": 60,
+    "EMBEDDING_MODEL": "all-MiniLM-L6-v2",
+    "LLM_MODEL": "google/flan-t5-base",
+    "DATA_DIR": "data",
+    "FIXED_URLS_FILE": "fixed_urls.json",
+    "CORPUS_FILE": "corpus.json",
+    "FAISS_INDEX_FILE": "faiss_index.bin",
+    "QUESTIONS_FILE": "questions.json",
+    "RESULTS_FILE": "results.csv"
+  },
+  "num_articles": 500,
+  "num_chunks": 1796,
+  "fixed_urls_count": 200,
+  "random_urls_count": 300
+}

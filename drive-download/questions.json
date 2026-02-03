@@ -1,0 +1,962 @@
+[
+  {
+    "id": "factual_96b07785a484",
+    "question": "How many lb is the middleweight division?",
+    "ground_truth": "160",
+    "source_url": "https://en.wikipedia.org/wiki/Middleweight",
+    "source_title": "Middleweight",
+    "source_chunk_id": "96b07785a484",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_9a2accf9cb37",
+    "question": "How old was Thomas De Quincey?",
+    "ground_truth": "3).",
+    "source_url": "https://en.wikipedia.org/wiki/Soho",
+    "source_title": "Soho",
+    "source_chunk_id": "9a2accf9cb37",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_28a5a8fe4066",
+    "question": "Who launched CapGeek?",
+    "ground_truth": "Matthew Wuest",
+    "source_url": "https://en.wikipedia.org/wiki/CapGeek",
+    "source_title": "CapGeek",
+    "source_chunk_id": "28a5a8fe4066",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_57d357c5231c",
+    "question": "When was the first municipal building on the site?",
+    "ground_truth": "1831",
+    "source_url": "https://en.wikipedia.org/wiki/March_Town_Hall",
+    "source_title": "March Town Hall",
+    "source_chunk_id": "57d357c5231c",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_3fd5212446f0",
+    "question": "Which happened first, Poland Street being destroyed by a bomb in 1940, or Poland Street being named for the King of Poland pub?",
+    "ground_truth": "Poland Street was named for the King of Poland pub",
+    "source_url": "https://en.wikipedia.org/wiki/Soho",
+    "source_title": "Soho",
+    "source_chunk_id": "3fd5212446f0",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_e7855cc9e8e6",
+    "question": "Where is Clepsicosma iridia found?",
+    "ground_truth": "New Zealand",
+    "source_url": "https://en.wikipedia.org/wiki/Clepsicosma",
+    "source_title": "Clepsicosma",
+    "source_chunk_id": "e7855cc9e8e6",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_1ccdb3a55bf0",
+    "question": "What is the name of linseed oil?",
+    "ground_truth": "Copra Copra",
+    "source_url": "https://en.wikipedia.org/wiki/Spontaneous_combustion",
+    "source_title": "Spontaneous combustion",
+    "source_chunk_id": "1ccdb3a55bf0",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_df53f9159613",
+    "question": "How old was Trahan when he moved to Nashville?",
+    "ground_truth": "3).",
+    "source_url": "https://en.wikipedia.org/wiki/Johnny_Rebel_(musician)",
+    "source_title": "Johnny Rebel (musician)",
+    "source_chunk_id": "df53f9159613",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_22e4c1182973",
+    "question": "What year was Wiig born?",
+    "ground_truth": "2024",
+    "source_url": "https://en.wikipedia.org/wiki/Kristen_Wiig",
+    "source_title": "Kristen Wiig",
+    "source_chunk_id": "22e4c1182973",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_b202d5b90f9a",
+    "question": "Where is the Arena Football team located?",
+    "ground_truth": "in Cumming, Georgia",
+    "source_url": "https://en.wikipedia.org/wiki/Cumming,_Georgia",
+    "source_title": "Cumming, Georgia",
+    "source_chunk_id": "b202d5b90f9a",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_659802ef7dda",
+    "question": "Which event whose own name paid homage to the popular personification of the United States occurred first?",
+    "ground_truth": "the World's Columbian Exposition",
+    "source_url": "https://en.wikipedia.org/wiki/Cornelia_(mother_of_the_Gracchi)",
+    "source_title": "Cornelia (mother of the Gracchi)",
+    "source_chunk_id": "659802ef7dda",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_62c236d3eba6",
+    "question": "Who wrote Versus?",
+    "ground_truth": "One",
+    "source_url": "https://en.wikipedia.org/wiki/Versus_(2022_manga)",
+    "source_title": "Versus (2022 manga)",
+    "source_chunk_id": "62c236d3eba6",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_48b19cf761ac",
+    "question": "Jackson has been vocal in pursuit?",
+    "ground_truth": "transparency on the issue",
+    "source_url": "https://en.wikipedia.org/wiki/Sandi_Jackson",
+    "source_title": "Sandi Jackson",
+    "source_chunk_id": "48b19cf761ac",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_bcb6b168ec0d",
+    "question": "How many seats did Coalicion Canaria have?",
+    "ground_truth": "156",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Spain_(1975%E2%80%93present)",
+    "source_title": "History of Spain (1975–present)",
+    "source_chunk_id": "bcb6b168ec0d",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_27586710a54b",
+    "question": "How did Proudfoot die?",
+    "ground_truth": "amyotrophic",
+    "source_url": "https://en.wikipedia.org/wiki/Tony_Proudfoot",
+    "source_title": "Tony Proudfoot",
+    "source_chunk_id": "27586710a54b",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_6a79ce3179ea",
+    "question": "What was the name of ABS-CBN soap opera?",
+    "ground_truth": "Kahit Isang",
+    "source_url": "https://en.wikipedia.org/wiki/Carmen_Soo",
+    "source_title": "Carmen Soo",
+    "source_chunk_id": "6a79ce3179ea",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_4f2ed1b7d913",
+    "question": "Who lost in the 2014 World Championship?",
+    "ground_truth": "Gălățanu",
+    "source_url": "https://en.wikipedia.org/wiki/Ciprian_G%C4%83l%C4%83%C8%9Banu",
+    "source_title": "Ciprian Gălățanu",
+    "source_chunk_id": "4f2ed1b7d913",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_9b0d187d57da",
+    "question": "What is the name of the journal that publishes PubMed Central?",
+    "ground_truth": "Cochrane",
+    "source_url": "https://en.wikipedia.org/wiki/CAMBRA",
+    "source_title": "CAMBRA",
+    "source_chunk_id": "9b0d187d57da",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_53d953bf1b6a",
+    "question": "She toured in the United States and Canada, mostly in the?",
+    "ground_truth": "Chicago Symphony",
+    "source_url": "https://en.wikipedia.org/wiki/Jeannette_Durno",
+    "source_title": "Jeannette Durno",
+    "source_chunk_id": "53d953bf1b6a",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_74fe6c60fad3",
+    "question": "Who is the protagonist of the TV series MASH, Hawkeye exposes a fraudulent surgeon?",
+    "ground_truth": "Jarod",
+    "source_url": "https://en.wikipedia.org/wiki/Ferdinand_Waldo_Demara",
+    "source_title": "Ferdinand Waldo Demara",
+    "source_chunk_id": "74fe6c60fad3",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_3ddb8429779f",
+    "question": "What did Thayaht call \"the most innovative, futuristic garment ever produced in the history?",
+    "ground_truth": "Italian fashion",
+    "source_url": "https://en.wikipedia.org/wiki/Thayaht",
+    "source_title": "Thayaht",
+    "source_chunk_id": "3ddb8429779f",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_bf325f9cffc8",
+    "question": "Who wrote the book  ?",
+    "ground_truth": "Shogakukan and Shochiku",
+    "source_url": "https://en.wikipedia.org/wiki/Ultraman_Zero",
+    "source_title": "Ultraman Zero",
+    "source_chunk_id": "bf325f9cffc8",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_bf878d15fe8a",
+    "question": "Who was the victim of the murder of six-year-old JonBenét Ramsey?",
+    "ground_truth": "JonBenét Ramsey",
+    "source_url": "https://en.wikipedia.org/wiki/Perfect_Murder,_Perfect_Town",
+    "source_title": "Perfect Murder, Perfect Town",
+    "source_chunk_id": "bf878d15fe8a",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_8df993f65366",
+    "question": "Who made his first FIFA World Cup qualification appearance in 2012?",
+    "ground_truth": "Ojala",
+    "source_url": "https://en.wikipedia.org/wiki/Juhani_Ojala",
+    "source_title": "Juhani Ojala",
+    "source_chunk_id": "8df993f65366",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_11225028c796",
+    "question": "Who was the leader of Vikingarna?",
+    "ground_truth": "John strand",
+    "source_url": "https://en.wikipedia.org/wiki/Swedish_National_Socialist_Party",
+    "source_title": "Swedish National Socialist Party",
+    "source_chunk_id": "11225028c796",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_2900a4f28096",
+    "question": "What is the name of a community shelter?",
+    "ground_truth": "fallout shelte",
+    "source_url": "https://en.wikipedia.org/wiki/Nuclear_fallout",
+    "source_title": "Nuclear fallout",
+    "source_chunk_id": "2900a4f28096",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_a67c059dc3d1",
+    "question": "What is Olive Kitteridge?",
+    "ground_truth": "an American television miniseries",
+    "source_url": "https://en.wikipedia.org/wiki/Olive_Kitteridge_(miniseries)",
+    "source_title": "Olive Kitteridge (miniseries)",
+    "source_chunk_id": "a67c059dc3d1",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_24ef2573bbe3",
+    "question": "Who was the CEO of Capital City Press?",
+    "ground_truth": "Richard Manship",
+    "source_url": "https://en.wikipedia.org/wiki/LSU_Gym/Armory",
+    "source_title": "LSU Gym/Armory",
+    "source_chunk_id": "24ef2573bbe3",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_b549a92081e3",
+    "question": "Who was eliminated from the tournament after finishing in second place?",
+    "ground_truth": "Israel",
+    "source_url": "https://en.wikipedia.org/wiki/Israel_at_the_European_Baseball_Championship",
+    "source_title": "Israel at the European Baseball Championship",
+    "source_chunk_id": "b549a92081e3",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_a2350205aeac",
+    "question": "Where does the Mountaineers play their home games?",
+    "ground_truth": "the Hope Coliseum",
+    "source_url": "https://en.wikipedia.org/wiki/West_Virginia_Mountaineers_men%27s_basketball",
+    "source_title": "West Virginia Mountaineers men's basketball",
+    "source_chunk_id": "a2350205aeac",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_3414de69c349",
+    "question": "What is the name of the infantry gun Puteaux SA 18?",
+    "ground_truth": "Puteaux SA 18",
+    "source_url": "https://en.wikipedia.org/wiki/Canon_d%27Infanterie_de_37_mod%C3%A8le_1916_TRP",
+    "source_title": "Canon d'Infanterie de 37 modèle 1916 TRP",
+    "source_chunk_id": "3414de69c349",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_5589be28d900",
+    "question": "Where are the black and white coats?",
+    "ground_truth": "southern African",
+    "source_url": "https://en.wikipedia.org/wiki/African_wild_dog",
+    "source_title": "African wild dog",
+    "source_chunk_id": "5589be28d900",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_51f476144f76",
+    "question": "How many warblers are there in the Cisticolidae?",
+    "ground_truth": "4).",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_birds_of_Metropolitan_France",
+    "source_title": "List of birds of Metropolitan France",
+    "source_chunk_id": "51f476144f76",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_ed1cf2bc8b15",
+    "question": "What is the county within Appleton city limits?",
+    "ground_truth": "Recreation County",
+    "source_url": "https://en.wikipedia.org/wiki/Calumet_County,_Wisconsin",
+    "source_title": "Calumet County, Wisconsin",
+    "source_chunk_id": "ed1cf2bc8b15",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_a719df4a46bf",
+    "question": "California gold fever.?",
+    "ground_truth": "The hamlet was founded",
+    "source_url": "https://en.wikipedia.org/wiki/Millwood,_Texas",
+    "source_title": "Millwood, Texas",
+    "source_chunk_id": "a719df4a46bf",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_5dc59cb9a767",
+    "question": "What are the Lutheran Reformers talking about?",
+    "ground_truth": "active righteousness",
+    "source_url": "https://en.wikipedia.org/wiki/The_two_kinds_of_righteousness",
+    "source_title": "The two kinds of righteousness",
+    "source_chunk_id": "5dc59cb9a767",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_80b4589612b4",
+    "question": "What does Joe receive oral sex from?",
+    "ground_truth": "a meek young",
+    "source_url": "https://en.wikipedia.org/wiki/Midnight_Cowboy",
+    "source_title": "Midnight Cowboy",
+    "source_chunk_id": "80b4589612b4",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_7863d8df40b4",
+    "question": "Adaptations Films?",
+    "ground_truth": "Ritual",
+    "source_url": "https://en.wikipedia.org/wiki/Ritual_(Pinner_novel)",
+    "source_title": "Ritual (Pinner novel)",
+    "source_chunk_id": "7863d8df40b4",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_c70cfb043835",
+    "question": "What college did Josh Whippy go to?",
+    "ground_truth": "Brigham Young",
+    "source_url": "https://en.wikipedia.org/wiki/Josh_Whippy",
+    "source_title": "Josh Whippy",
+    "source_chunk_id": "c70cfb043835",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_bbc246ed3de7",
+    "question": "Who composed \"Sadda Haq\" (transl. Our Right)?",
+    "ground_truth": "A. R. Rahman",
+    "source_url": "https://en.wikipedia.org/wiki/Sadda_Haq_(song)",
+    "source_title": "Sadda Haq (song)",
+    "source_chunk_id": "bbc246ed3de7",
+    "question_type": "factual"
+  },
+  {
+    "id": "inferential_089a2cc4474b",
+    "question": "How many studios were there in Soho between 1978 and 1987?",
+    "ground_truth": "The following is a list of audio post-production facilities in Soho between 1978 and 1987.",
+    "source_url": "https://en.wikipedia.org/wiki/Soho",
+    "source_title": "Soho",
+    "source_chunk_id": "089a2cc4474b",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_154b2482106a",
+    "question": "How many contestants were there?",
+    "ground_truth": "Thirty-six",
+    "source_url": "https://en.wikipedia.org/wiki/America%27s_Got_Talent_season_11",
+    "source_title": "America's Got Talent season 11",
+    "source_chunk_id": "154b2482106a",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_f3bb97072397",
+    "question": "How does the death penalty work?",
+    "ground_truth": "This Act came into force in 2023",
+    "source_url": "https://en.wikipedia.org/wiki/Sodomy_law",
+    "source_title": "Sodomy law",
+    "source_chunk_id": "f3bb97072397",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_b1ed8b24d1c9",
+    "question": "How old was Mondor when he died?",
+    "ground_truth": "He died on October 3, 2010",
+    "source_url": "https://en.wikipedia.org/wiki/Ben_Mondor",
+    "source_title": "Ben Mondor",
+    "source_chunk_id": "b1ed8b24d1c9",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_7b925a37112b",
+    "question": "How did the judges decide who would win the final?",
+    "ground_truth": "Online Public Vote",
+    "source_url": "https://en.wikipedia.org/wiki/America%27s_Got_Talent_season_11",
+    "source_title": "America's Got Talent season 11",
+    "source_chunk_id": "7b925a37112b",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_fbbd7048c6e8",
+    "question": "Why was Timothy O'Brien born?",
+    "ground_truth": "Early life",
+    "source_url": "https://en.wikipedia.org/wiki/Tim_O%27Brien_(musician)",
+    "source_title": "Tim O'Brien (musician)",
+    "source_chunk_id": "fbbd7048c6e8",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_8ed9ab05e051",
+    "question": "Why does Logan imitate Yoda?",
+    "ground_truth": "Aaron says that Los Angeles Lakers coach Phil Jackson gave him the novel Siddhartha to read",
+    "source_url": "https://en.wikipedia.org/wiki/Hot_Dogs_(Veronica_Mars)",
+    "source_title": "Hot Dogs (Veronica Mars)",
+    "source_chunk_id": "8ed9ab05e051",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_80d97bbd7ac3",
+    "question": "How long does it take for the flowers to open?",
+    "ground_truth": "no more than one hour",
+    "source_url": "https://en.wikipedia.org/wiki/Mentzelia_decapetala",
+    "source_title": "Mentzelia decapetala",
+    "source_chunk_id": "80d97bbd7ac3",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_ce5779e24914",
+    "question": "How many games did Israel win?",
+    "ground_truth": "all three games",
+    "source_url": "https://en.wikipedia.org/wiki/Israel_at_the_European_Baseball_Championship",
+    "source_title": "Israel at the European Baseball Championship",
+    "source_chunk_id": "ce5779e24914",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_c503d07ed61a",
+    "question": "How large is the runway at Iowa World War II Army Airfield?",
+    "ground_truth": "5,100 x 75",
+    "source_url": "https://en.wikipedia.org/wiki/Spencer_Municipal_Airport",
+    "source_title": "Spencer Municipal Airport",
+    "source_chunk_id": "c503d07ed61a",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_6b9180d1f281",
+    "question": "Why did Linda Simcox live in Lancashire?",
+    "ground_truth": "She had four sons and two daught",
+    "source_url": "https://en.wikipedia.org/wiki/Penmaenmawr_Killings",
+    "source_title": "Penmaenmawr Killings",
+    "source_chunk_id": "6b9180d1f281",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_d65a2951e4a5",
+    "question": "How long did Birkhimer serve in the 4th Iowa Cavalry?",
+    "ground_truth": "Mustered out of service",
+    "source_url": "https://en.wikipedia.org/wiki/William_E._Birkhimer",
+    "source_title": "William E. Birkhimer",
+    "source_chunk_id": "d65a2951e4a5",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_9c7ccca074ac",
+    "question": "Why were the walls covered with Minton tiles?",
+    "ground_truth": "The interior was one enormous room",
+    "source_url": "https://en.wikipedia.org/wiki/Provident_Life_%26_Trust_Company",
+    "source_title": "Provident Life & Trust Company",
+    "source_chunk_id": "9c7ccca074ac",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_fc2dcaaa311f",
+    "question": "How does water polo work?",
+    "ground_truth": "Water polo on the International Olympic Committee website",
+    "source_url": "https://en.wikipedia.org/wiki/Soviet_Union_men%27s_Olympic_water_polo_team_records_and_statistics",
+    "source_title": "Soviet Union men's Olympic water polo team records and statistics",
+    "source_chunk_id": "fc2dcaaa311f",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_5f54f17d81d6",
+    "question": "Why did Trahan's song \"Lâche pas la patate\" (also known as \"The Potato Song\"), sung by Jimmy?",
+    "ground_truth": "Trahan largely forgot about the venture",
+    "source_url": "https://en.wikipedia.org/wiki/Johnny_Rebel_(musician)",
+    "source_title": "Johnny Rebel (musician)",
+    "source_chunk_id": "5f54f17d81d6",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_afb7c0a93010",
+    "question": "Why did O'Brien start his own record label?",
+    "ground_truth": "I wanted to do the whole spectrum of folk",
+    "source_url": "https://en.wikipedia.org/wiki/Tim_O%27Brien_(musician)",
+    "source_title": "Tim O'Brien (musician)",
+    "source_chunk_id": "afb7c0a93010",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_f53ae41c740b",
+    "question": "How large is the African wild dog's tail?",
+    "ground_truth": "29 to 41 cm (11 to 16 in)",
+    "source_url": "https://en.wikipedia.org/wiki/African_wild_dog",
+    "source_title": "African wild dog",
+    "source_chunk_id": "f53ae41c740b",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_1bc6ed784dc5",
+    "question": "Why is the building subdued?",
+    "ground_truth": "The exterior materials in",
+    "source_url": "https://en.wikipedia.org/wiki/Ismaili_Centre,_London",
+    "source_title": "Ismaili Centre, London",
+    "source_chunk_id": "1bc6ed784dc5",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_d4ba45d7aa7b",
+    "question": "How did De-illumination promote the album?",
+    "ground_truth": "They visited almost all the major cities of Bangladesh",
+    "source_url": "https://en.wikipedia.org/wiki/De-illumination",
+    "source_title": "De-illumination",
+    "source_chunk_id": "d4ba45d7aa7b",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_7229067c2d18",
+    "question": "How do nuclear fallout affect the environment?",
+    "ground_truth": "Detonations conducted near the surface of the earth irradiated thousands of tons",
+    "source_url": "https://en.wikipedia.org/wiki/Nuclear_fallout",
+    "source_title": "Nuclear fallout",
+    "source_chunk_id": "7229067c2d18",
+    "question_type": "inferential"
+  },
+  {
+    "id": "comparative_acab59a91014_2ce75ad4b55e",
+    "question": "He published a specimen of his Lexicon?",
+    "ground_truth": "was well received",
+    "source_url": "https://en.wikipedia.org/wiki/Fearghal_%C3%93_Taidg_an_Teaghlaigh",
+    "source_url_2": "https://en.wikipedia.org/wiki/Edward_Valentine_Blomfield",
+    "source_title": "Fearghal Ó Taidg an Teaghlaigh vs Edward Valentine Blomfield",
+    "source_chunk_id": "acab59a91014",
+    "source_chunk_id_2": "2ce75ad4b55e",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_90fc6bc24648_2664be7ad2ba",
+    "question": "What is the name of the song that Mitchell co-wrote with Aliyah?",
+    "ground_truth": "\"It Girl (Fan Remix",
+    "source_url": "https://en.wikipedia.org/wiki/Outline_of_the_Danish_Armed_Forces_at_the_end_of_the_Cold_War",
+    "source_url_2": "https://en.wikipedia.org/wiki/Ve%27ondre_Mitchell",
+    "source_title": "Outline of the Danish Armed Forces at the end of the Cold War vs Ve'ondre Mitchell",
+    "source_chunk_id": "90fc6bc24648",
+    "source_chunk_id_2": "2664be7ad2ba",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_130d284112a6_fdead1bff6dd",
+    "question": "English language congregation?",
+    "ground_truth": "It has both English and Thai",
+    "source_url": "https://en.wikipedia.org/wiki/Philip_Morris_(cigarette)",
+    "source_url_2": "https://en.wikipedia.org/wiki/Christ_Church_Bangkok",
+    "source_title": "Philip Morris (cigarette) vs Christ Church Bangkok",
+    "source_chunk_id": "130d284112a6",
+    "source_chunk_id_2": "fdead1bff6dd",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_f6efcfdddba9_1037ffe74f1d",
+    "question": "Tangible common equity (TCE), the subset?",
+    "ground_truth": "of shareholders' equity",
+    "source_url": "https://en.wikipedia.org/wiki/Tangible_common_equity",
+    "source_url_2": "https://en.wikipedia.org/wiki/Rocks_Push",
+    "source_title": "Tangible common equity vs Rocks Push",
+    "source_chunk_id": "f6efcfdddba9",
+    "source_chunk_id_2": "1037ffe74f1d",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_4263da7b56bd_5945cee9d5e2",
+    "question": "The Ivindo River flows from northeast Gabon?",
+    "ground_truth": "The Ivindo River flows",
+    "source_url": "https://en.wikipedia.org/wiki/Ivindo_River",
+    "source_url_2": "https://en.wikipedia.org/wiki/Bob_Bullock",
+    "source_title": "Ivindo River vs Bob Bullock",
+    "source_chunk_id": "4263da7b56bd",
+    "source_chunk_id_2": "5945cee9d5e2",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_ef69b047cec0_b20f61258dc0",
+    "question": "Which team did McCarthy play for in the 1980s?",
+    "ground_truth": "the New England Patriots",
+    "source_url": "https://en.wikipedia.org/wiki/Shaid_Zhamaldayev",
+    "source_url_2": "https://en.wikipedia.org/wiki/Mike_McCarthy_(gridiron_football_executive)",
+    "source_title": "Shaid Zhamaldayev vs Mike McCarthy (gridiron football executive)",
+    "source_chunk_id": "ef69b047cec0",
+    "source_chunk_id_2": "b20f61258dc0",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_c5ce7f62053a_e88081513da9",
+    "question": "The most important progestogen?",
+    "ground_truth": "progesterone",
+    "source_url": "https://en.wikipedia.org/wiki/Progestogen",
+    "source_url_2": "https://en.wikipedia.org/wiki/Christopher_Dye",
+    "source_title": "Progestogen vs Christopher Dye",
+    "source_chunk_id": "c5ce7f62053a",
+    "source_chunk_id_2": "e88081513da9",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_21db1b6774cb_b49069efe9c1",
+    "question": "was an American architect practicing in New?",
+    "ground_truth": "Joseph Hubert McGuire (January 21, 1866 April 28, 1947",
+    "source_url": "https://en.wikipedia.org/wiki/Joseph_Hubert_McGuire",
+    "source_url_2": "https://en.wikipedia.org/wiki/Here%27s_Lee_Morgan",
+    "source_title": "Joseph Hubert McGuire vs Here's Lee Morgan",
+    "source_chunk_id": "21db1b6774cb",
+    "source_chunk_id_2": "b49069efe9c1",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_24ef2573bbe3_05666ecd5a73",
+    "question": "There is no modern village in Swainby?",
+    "ground_truth": "There is no modern village",
+    "source_url": "https://en.wikipedia.org/wiki/LSU_Gym/Armory",
+    "source_url_2": "https://en.wikipedia.org/wiki/Swainby_with_Allerthorpe",
+    "source_title": "LSU Gym/Armory vs Swainby with Allerthorpe",
+    "source_chunk_id": "24ef2573bbe3",
+    "source_chunk_id_2": "05666ecd5a73",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_d66f7c21bfa4_4eaea27c1212",
+    "question": "Which company is based in Erlanger?",
+    "ground_truth": "WILD Flavors",
+    "source_url": "https://en.wikipedia.org/wiki/Glossary_of_woodworking",
+    "source_url_2": "https://en.wikipedia.org/wiki/Wild_Flavors",
+    "source_title": "Glossary of woodworking vs Wild Flavors",
+    "source_chunk_id": "d66f7c21bfa4",
+    "source_chunk_id_2": "4eaea27c1212",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_ec55a83483a5_5090541b4a27",
+    "question": "heritage-listed?",
+    "ground_truth": "The Metters Building is a",
+    "source_url": "https://en.wikipedia.org/wiki/Certina_Holding",
+    "source_url_2": "https://en.wikipedia.org/wiki/Metters_Building",
+    "source_title": "Certina Holding vs Metters Building",
+    "source_chunk_id": "ec55a83483a5",
+    "source_chunk_id_2": "5090541b4a27",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_9a048fc9385a_db3fc3ce0828",
+    "question": "he was born in a rural area?",
+    "ground_truth": "he got opportunity to act",
+    "source_url": "https://en.wikipedia.org/wiki/Gribovsky_G-23",
+    "source_url_2": "https://en.wikipedia.org/wiki/Master_Viswam",
+    "source_title": "Gribovsky G-23 vs Master Viswam",
+    "source_chunk_id": "9a048fc9385a",
+    "source_chunk_id_2": "db3fc3ce0828",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_d58334fee3fc_a44ea128177e",
+    "question": "Battle of Tacuarembó?",
+    "ground_truth": "The Battle of Tacuarembó",
+    "source_url": "https://en.wikipedia.org/wiki/Edgar_Gott",
+    "source_url_2": "https://en.wikipedia.org/wiki/Battle_of_Tacuaremb%C3%B3",
+    "source_title": "Edgar Gott vs Battle of Tacuarembó",
+    "source_chunk_id": "d58334fee3fc",
+    "source_chunk_id_2": "a44ea128177e",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_69ce714a2f36_c7cc9a108996",
+    "question": "What is the difference between Correa Netto and Manuel Viegas? (Answer: A).?",
+    "ground_truth": "He exchanged several explicitly homosexual love letters with Manuel Viegas",
+    "source_url": "https://en.wikipedia.org/wiki/DXLX",
+    "source_url_2": "https://en.wikipedia.org/wiki/Francisco_Correa_Netto",
+    "source_title": "DXLX vs Francisco Correa Netto",
+    "source_chunk_id": "69ce714a2f36",
+    "source_chunk_id_2": "c7cc9a108996",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_c3f0aadbcd6b_43cec60a1f28",
+    "question": "They do not have an external thumb?",
+    "ground_truth": "White-bellied spider monkey",
+    "source_url": "https://en.wikipedia.org/wiki/Mary_E._Costanza",
+    "source_url_2": "https://en.wikipedia.org/wiki/White-bellied_spider_monkey",
+    "source_title": "Mary E. Costanza vs White-bellied spider monkey",
+    "source_chunk_id": "c3f0aadbcd6b",
+    "source_chunk_id_2": "43cec60a1f28",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_b4b679da4fc6_3b2279720c2c",
+    "question": "Naryilco Station, also known?",
+    "ground_truth": "Naryilco Downs",
+    "source_url": "https://en.wikipedia.org/wiki/Monumento_ao_Bombeiro",
+    "source_url_2": "https://en.wikipedia.org/wiki/Naryilco",
+    "source_title": "Monumento ao Bombeiro vs Naryilco",
+    "source_chunk_id": "b4b679da4fc6",
+    "source_chunk_id_2": "3b2279720c2c",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_6952d1218af8_490659d979d5",
+    "question": "the Netherlands and Morocco?",
+    "ground_truth": "in Arnhem on 21",
+    "source_url": "https://en.wikipedia.org/wiki/Thayaht",
+    "source_url_2": "https://en.wikipedia.org/wiki/1999_Rotterdam_riots",
+    "source_title": "Thayaht vs 1999 Rotterdam riots",
+    "source_chunk_id": "6952d1218af8",
+    "source_chunk_id_2": "490659d979d5",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_692c9020c8d2_849b8a9df47a",
+    "question": "Sodomy remains a crime?",
+    "ground_truth": "some parts of Asia and Oceania",
+    "source_url": "https://en.wikipedia.org/wiki/Munich_School_of_Philosophy",
+    "source_url_2": "https://en.wikipedia.org/wiki/Sodomy_law",
+    "source_title": "Munich School of Philosophy vs Sodomy law",
+    "source_chunk_id": "692c9020c8d2",
+    "source_chunk_id_2": "849b8a9df47a",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_f27203199205_ff1217b517ea",
+    "question": "What is the difference between the two books?",
+    "ground_truth": "Ritual (Pinner novel)",
+    "source_url": "https://en.wikipedia.org/wiki/Ritual_(Pinner_novel)",
+    "source_url_2": "https://en.wikipedia.org/wiki/David_Acord",
+    "source_title": "Ritual (Pinner novel) vs David Acord",
+    "source_chunk_id": "f27203199205",
+    "source_chunk_id_2": "ff1217b517ea",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_a13ee7f5235c_1752d544a289",
+    "question": "What is the difference between the two texts?",
+    "ground_truth": "Text 1 (Nigel Gilbert): on modelling the emergence of organised society in prehistoric France, with Jim Doran",
+    "source_url": "https://en.wikipedia.org/wiki/Nigel_Gilbert",
+    "source_url_2": "https://en.wikipedia.org/wiki/Verastem_Oncology",
+    "source_title": "Nigel Gilbert vs Verastem Oncology",
+    "source_chunk_id": "a13ee7f5235c",
+    "source_chunk_id_2": "1752d544a289",
+    "question_type": "comparative"
+  },
+  {
+    "id": "multihop_1efb925092c9_e992ae4ff8c9",
+    "question": "What year was \"Safe\" released?",
+    "ground_truth": "It was released on September 19, 2025",
+    "source_url": "https://en.wikipedia.org/wiki/Safe_(Cardi_B_song)",
+    "source_title": "Safe (Cardi B song)",
+    "source_chunk_id": "1efb925092c9",
+    "source_chunk_id_2": "e992ae4ff8c9",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_de21cdeb5483_4c3e3a093fda",
+    "question": "What is the name of the album that was released by Bethel Music?",
+    "ground_truth": "House of Miracles",
+    "source_url": "https://en.wikipedia.org/wiki/House_of_Miracles_(Brandon_Lake_album)",
+    "source_title": "House of Miracles (Brandon Lake album)",
+    "source_chunk_id": "de21cdeb5483",
+    "source_chunk_id_2": "4c3e3a093fda",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_99eba16f461c_a13ee7f5235c",
+    "question": "What journal was CECAN founded in 20?",
+    "ground_truth": "The Centre authored",
+    "source_url": "https://en.wikipedia.org/wiki/Nigel_Gilbert",
+    "source_title": "Nigel Gilbert",
+    "source_chunk_id": "99eba16f461c",
+    "source_chunk_id_2": "a13ee7f5235c",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_fbbd7048c6e8_448d29339d68",
+    "question": "What was the name of O'Brien's debut album?",
+    "ground_truth": "Take Me Back",
+    "source_url": "https://en.wikipedia.org/wiki/Tim_O%27Brien_(musician)",
+    "source_title": "Tim O'Brien (musician)",
+    "source_chunk_id": "fbbd7048c6e8",
+    "source_chunk_id_2": "448d29339d68",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_7863d8df40b4_f27203199205",
+    "question": "What is the name of the author of Ritual?",
+    "ground_truth": "David Pinner",
+    "source_url": "https://en.wikipedia.org/wiki/Ritual_(Pinner_novel)",
+    "source_title": "Ritual (Pinner novel)",
+    "source_chunk_id": "7863d8df40b4",
+    "source_chunk_id_2": "f27203199205",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_ae5dbfd06451_74b1c9bcadd2",
+    "question": "Who was Frances K. Smith's husband?",
+    "ground_truth": "Moncrieff Williamson",
+    "source_url": "https://en.wikipedia.org/wiki/Frances_K._Smith",
+    "source_title": "Frances K. Smith",
+    "source_chunk_id": "ae5dbfd06451",
+    "source_chunk_id_2": "74b1c9bcadd2",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_54472e82132a_7dc95611ef63",
+    "question": "What is the name of John D. Boswell's second film?",
+    "ground_truth": "Timelapse of the Entire Universe",
+    "source_url": "https://en.wikipedia.org/wiki/Timelapse_of_the_Future",
+    "source_title": "Timelapse of the Future",
+    "source_chunk_id": "54472e82132a",
+    "source_chunk_id_2": "7dc95611ef63",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_fd8e9234acd6_43a78a01f747",
+    "question": "What was Harnack's occupation in 1868?",
+    "ground_truth": "In 1868, he was called to London, following the murder of a policeman",
+    "source_url": "https://en.wikipedia.org/wiki/Robert_Anderson_(Scotland_Yard_official)",
+    "source_title": "Robert Anderson (Scotland Yard official)",
+    "source_chunk_id": "fd8e9234acd6",
+    "source_chunk_id_2": "43a78a01f747",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_c37d3c0db3c2_75ae7a824452",
+    "question": "What was the name of the film that was shown at the Anthology Film Archives in New York?",
+    "ground_truth": "Happy Endings",
+    "source_url": "https://en.wikipedia.org/wiki/Happy_Endings%3F",
+    "source_title": "Happy Endings?",
+    "source_chunk_id": "c37d3c0db3c2",
+    "source_chunk_id_2": "75ae7a824452",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_e1c3b8bcedbe_85cce06b0faf",
+    "question": "Who is the oldest person to be born with the surname Conroy?",
+    "ground_truth": "Jack Conroy (1898-1990)",
+    "source_url": "https://en.wikipedia.org/wiki/Conroy",
+    "source_title": "Conroy",
+    "source_chunk_id": "e1c3b8bcedbe",
+    "source_chunk_id_2": "85cce06b0faf",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_fdead1bff6dd_0ed1726da860",
+    "question": "How long had it been since the church was founded?",
+    "ground_truth": "Text 2: on 1 May 1864",
+    "source_url": "https://en.wikipedia.org/wiki/Christ_Church_Bangkok",
+    "source_title": "Christ Church Bangkok",
+    "source_chunk_id": "fdead1bff6dd",
+    "source_chunk_id_2": "0ed1726da860",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_ad09f268d9f1_e2f00115f60f",
+    "question": "What is the name of Owen's school?",
+    "ground_truth": "University of New South Wales",
+    "source_url": "https://en.wikipedia.org/wiki/Anthony_Owen",
+    "source_title": "Anthony Owen",
+    "source_chunk_id": "ad09f268d9f1",
+    "source_chunk_id_2": "e2f00115f60f",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_f39f3b044cba_283ea3d6ccf0",
+    "question": "How long did it take for a coalition to form a coalition before an election?",
+    "ground_truth": "ten days of the election",
+    "source_url": "https://en.wikipedia.org/wiki/2023_Ceuta_Assembly_election",
+    "source_title": "2023 Ceuta Assembly election",
+    "source_chunk_id": "f39f3b044cba",
+    "source_chunk_id_2": "283ea3d6ccf0",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_bf03c4f265fa_ef5c61e4529d",
+    "question": "What award did Revoyr receive from Booklist?",
+    "ground_truth": "Reception Southland",
+    "source_url": "https://en.wikipedia.org/wiki/Southland_(novel)",
+    "source_title": "Southland (novel)",
+    "source_chunk_id": "bf03c4f265fa",
+    "source_chunk_id_2": "ef5c61e4529d",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_ed422903311a_7ac64b6cae44",
+    "question": "How is alonizing treated?",
+    "ground_truth": "the diffusion of aluminum into the surface of a base metal through high temperature vapors",
+    "source_url": "https://en.wikipedia.org/wiki/Alonizing",
+    "source_title": "Alonizing",
+    "source_chunk_id": "ed422903311a",
+    "source_chunk_id_2": "7ac64b6cae44",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_d8f34b5ae999_bded0e122e8f",
+    "question": "What was the name of the Monetary Authority of Macao?",
+    "ground_truth": "Text 2: The Monetary Authority",
+    "source_url": "https://en.wikipedia.org/wiki/Monetary_Authority_of_Macao",
+    "source_title": "Monetary Authority of Macao",
+    "source_chunk_id": "d8f34b5ae999",
+    "source_chunk_id_2": "bded0e122e8f",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_33b0ee1c8154_929c7efe8ef8",
+    "question": "Who is the director of Ebony Ivory?",
+    "ground_truth": "Jim Hosking",
+    "source_url": "https://en.wikipedia.org/wiki/Ebony_%26_Ivory_(film)",
+    "source_title": "Ebony & Ivory (film)",
+    "source_chunk_id": "33b0ee1c8154",
+    "source_chunk_id_2": "929c7efe8ef8",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_fa9b4cbaf8b3_fffbc34103b7",
+    "question": "What is the name of the school that Sacred Heart-Saint Wenceslaus will be celebrating its 150th anniversary in?",
+    "ground_truth": "Sacred Heart-Saint Wenceslaus Parish School",
+    "source_url": "https://en.wikipedia.org/wiki/Sacred_Heart-Saint_Wenceslaus_Church",
+    "source_title": "Sacred Heart-Saint Wenceslaus Church",
+    "source_chunk_id": "fa9b4cbaf8b3",
+    "source_chunk_id_2": "fffbc34103b7",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_d365c2b2930d_077a7b1f7c66",
+    "question": "What year did GURPS The Prisoner come out?",
+    "ground_truth": "GURPS The Prisoner is a supplement published",
+    "source_url": "https://en.wikipedia.org/wiki/GURPS_The_Prisoner",
+    "source_title": "GURPS The Prisoner",
+    "source_chunk_id": "d365c2b2930d",
+    "source_chunk_id_2": "077a7b1f7c66",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_6b3ef9d19eed_4f2ed1b7d913",
+    "question": "How old is Ciprian Gălățanu?",
+    "ground_truth": "Text 1: Ciprian Gălățanu",
+    "source_url": "https://en.wikipedia.org/wiki/Ciprian_G%C4%83l%C4%83%C8%9Banu",
+    "source_title": "Ciprian Gălățanu",
+    "source_chunk_id": "6b3ef9d19eed",
+    "source_chunk_id_2": "4f2ed1b7d913",
+    "question_type": "multi-hop"
+  }
+]

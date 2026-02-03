@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hybrid RAG System - Enhanced Evaluation Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        h3 { color: #7f8c8d; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #3498db; color: white; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        .metric-card { display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; margin: 10px; border-radius: 10px; min-width: 150px; text-align: center; }
+        .metric-card.novel { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .metric-value { font-size: 2em; font-weight: bold; }
+        .metric-label { font-size: 0.9em; opacity: 0.9; }
+        .success { color: #27ae60; }
+        .warning { color: #f39c12; }
+        .error { color: #e74c3c; }
+        .justification { background: #ecf0f1; padding: 15px; border-left: 4px solid #3498db; margin: 15px 0; }
+        .novel-section { background: #fff3cd; padding: 20px; border-radius: 10px; margin: 20px 0; border: 2px solid #ffc107; }
+        img { max-width: 100%; height: auto; margin: 20px 0; border-radius: 5px; }
+        .badge { display: inline-block; padding: 5px 10px; border-radius: 15px; font-size: 0.8em; margin: 5px; }
+        .badge-novel { background: #ffc107; color: #000; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Hybrid RAG System - Enhanced Evaluation Report</h1>
+        <p><strong>Generated:</strong> 2026-02-02 22:26:09</p>
+        <p><strong>Total Questions Evaluated:</strong> 100</p>
+        <p><span class="badge badge-novel">✨ NOVEL</span> = Innovative metrics introduced in this evaluation</p>
+
+        <h2>📊 Overall Performance Summary</h2>
+        <h3>Standard Metrics</h3>
+        <div style="text-align: center;">
+            <div class="metric-card">
+                <div class="metric-value">0.732</div>
+                <div class="metric-label">MRR (URL-Level)</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.342</div>
+                <div class="metric-label">ROUGE-L F1</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.485</div>
+                <div class="metric-label">Semantic Similarity</div>
+            </div>
+        </div>
+        
+        <h3>Novel Metrics <span class="badge badge-novel">✨ NOVEL</span></h3>
+        <div style="text-align: center;">
+            <div class="metric-card novel">
+                <div class="metric-value">N/A</div>
+                <div class="metric-label">Entity Coverage</div>
+            </div>
+            <div class="metric-card novel">
+                <div class="metric-value">0.274</div>
+                <div class="metric-label">Groundedness</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.28s</div>
+                <div class="metric-label">Avg Response Time</div>
+            </div>
+        </div>
+
+        <div class="novel-section">
+            <h2>🧑‍⚖️ LLM-as-Judge Evaluation <span class="badge badge-novel">✨ NOVEL</span></h2>
+            <p>An LLM evaluator rates each answer on 4 quality dimensions (1-5 scale).</p>
+            <table>
+                <tr><th>Dimension</th><th>Avg Score</th><th>Description</th></tr>
+                <tr><td>Accuracy</td><td>0.00/5</td><td>Factual correctness of the answer</td></tr>
+                <tr><td>Completeness</td><td>0.00/5</td><td>Coverage of all relevant aspects</td></tr>
+                <tr><td>Relevance</td><td>0.00/5</td><td>Direct relevance to the question</td></tr>
+                <tr><td>Coherence</td><td>0.00/5</td><td>Logical flow and clarity</td></tr>
+            </table>
+            <p><strong>Overall LLM-as-Judge Score: 0.00/5</strong></p>
+        </div>
+
+        <div class="novel-section">
+            <h2>⚔️ Adversarial Testing Results <span class="badge badge-novel">✨ NOVEL</span></h2>
+            <p>Tests system robustness against paraphrased, negated, and unanswerable questions.</p>
+            <table>
+                <tr><th>Test Type</th><th>Score</th><th>Interpretation</th></tr>
+                <tr>
+                    <td>Paraphrase Robustness</td>
+                    <td>20.0%</td>
+                    <td>Needs Improvement</td>
+                </tr>
+                <tr>
+                    <td>Negation Handling</td>
+                    <td>10.0%</td>
+                    <td>Needs Improvement</td>
+                </tr>
+                <tr>
+                    <td>Hallucination Risk</td>
+                    <td>0.0%</td>
+                    <td>Low Risk (Good)</td>
+                </tr>
+            </table>
+            <p><strong>Overall Robustness Score: 43.3%</strong></p>
+        </div>
+
+        <h2>📐 Novel Metric Justifications <span class="badge badge-novel">✨ NOVEL</span></h2>
+
+        <h3>4. Entity Coverage Ratio</h3>
+        <div class="justification">
+            <p><strong>Why Novel:</strong> Unlike standard metrics, Entity Coverage focuses on NAMED ENTITIES (people, dates, numbers, monetary values) which are critical for factual accuracy in Wikipedia-based Q&A.</p>
+            <p><strong>Calculation:</strong> Extracts entities from context and answer using regex patterns, then computes: |Context Entities ∩ Answer Entities| / |Context Entities|</p>
+            <p><strong>Advantages over ROUGE-L:</strong> Focuses on high-value factual content rather than all n-grams. A paraphrased answer with correct entities scores high.</p>
+        </div>
+
+        <h3>5. Answer Groundedness Score</h3>
+        <div class="justification">
+            <p><strong>Why Novel:</strong> Measures whether the generated answer is semantically derived from the retrieved context, detecting potential hallucinations.</p>
+            <p><strong>Calculation:</strong> Cosine similarity between answer embedding and CONTEXT embedding (not reference answer).</p>
+            <p><strong>Advantages:</strong> Unlike Semantic Similarity (answer vs reference), this catches hallucinations where the model generates plausible but unsupported content.</p>
+        </div>
+
+        <h3>6. LLM-as-Judge</h3>
+        <div class="justification">
+            <p><strong>Why Novel:</strong> Automated evaluation using an LLM to judge answer quality across multiple dimensions, more nuanced than single-score metrics.</p>
+            <p><strong>Dimensions:</strong> Accuracy, Completeness, Relevance, Coherence - each rated 1-5.</p>
+            <p><strong>Advantages:</strong> Captures aspects of quality that are difficult to measure with n-gram or embedding-based metrics alone.</p>
+        </div>
+
+        <h2>🔬 Ablation Study: Dense vs Sparse vs Hybrid</h2>
+        <table>
+            <tr>
+                <th>Mode</th>
+                <th>MRR (URL)</th>
+                <th>ROUGE-L F1</th>
+                <th>Semantic Similarity</th>
+                <th>Avg Time (s)</th>
+            </tr>
+    
+            <tr>
+                <td><strong>Dense</strong></td>
+                <td>0.6550</td>
+                <td>0.2867</td>
+                <td>0.4250</td>
+                <td>0.284</td>
+            </tr>
+        
+            <tr>
+                <td><strong>Sparse</strong></td>
+                <td>0.7600</td>
+                <td>0.3358</td>
+                <td>0.4818</td>
+                <td>0.261</td>
+            </tr>
+        
+            <tr>
+                <td><strong>Hybrid</strong></td>
+                <td>0.7317</td>
+                <td>0.3422</td>
+                <td>0.4850</td>
+                <td>0.278</td>
+            </tr>
+        
+        </table>
+        
+        <h2>📈 Visualizations</h2>
+        <img src="evaluation_visualizations.png" alt="Evaluation Visualizations">
+        <img src="enhanced_visualizations.png" alt="Enhanced Visualizations with Novel Metrics">
+        <img src="error_analysis.png" alt="Error Analysis">
+
+        <hr>
+        <p style="text-align: center; color: #7f8c8d;">Hybrid RAG System - BITS Pilani Conversational AI Assignment 2</p>
+        <p style="text-align: center; color: #7f8c8d;"><span class="badge badge-novel">✨ NOVEL</span> metrics and evaluations designed for this assignment</p>
+    </div>
+</body>
+</html>
+    

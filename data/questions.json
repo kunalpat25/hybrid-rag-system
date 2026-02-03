@@ -1,0 +1,940 @@
+[
+  {
+    "id": "factual_b496bf7cf180",
+    "question": "How is a pop-up window created?",
+    "ground_truth": "JavaScript that uses cross-site scripting",
+    "source_url": "https://en.wikipedia.org/wiki/Pop-up_ad",
+    "source_title": "Pop-up ad",
+    "source_chunk_id": "b496bf7cf180",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_63df1aa2b106",
+    "question": "What is the name of a group of wild dogs?",
+    "ground_truth": "African Wild Dog Conservancy",
+    "source_url": "https://en.wikipedia.org/wiki/African_wild_dog",
+    "source_title": "African wild dog",
+    "source_chunk_id": "63df1aa2b106",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_784896313f8c",
+    "question": "Who wrote the song \"Reaching Higher\"?",
+    "ground_truth": "Borg and Vella",
+    "source_url": "https://en.wikipedia.org/wiki/Gerard_James_Borg",
+    "source_title": "Gerard James Borg",
+    "source_chunk_id": "784896313f8c",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_697416919ad1",
+    "question": "What is the term cowboy pop used for?",
+    "ground_truth": "soft rock performers",
+    "source_url": "https://en.wikipedia.org/wiki/Cowboy_pop",
+    "source_title": "Cowboy pop",
+    "source_chunk_id": "697416919ad1",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_22e4c1182973",
+    "question": "When was Wiig's paternal grandfather?",
+    "ground_truth": "as a child",
+    "source_url": "https://en.wikipedia.org/wiki/Kristen_Wiig",
+    "source_title": "Kristen Wiig",
+    "source_chunk_id": "22e4c1182973",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_d365c2b2930d",
+    "question": "What is GURPS The Prisoner?",
+    "ground_truth": "a rules supplement",
+    "source_url": "https://en.wikipedia.org/wiki/GURPS_The_Prisoner",
+    "source_title": "GURPS The Prisoner",
+    "source_chunk_id": "d365c2b2930d",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_ea0949185f12",
+    "question": "How long did it take to build seven houses on the 16,000-square-foot plot?",
+    "ground_truth": "In the 1860s",
+    "source_url": "https://en.wikipedia.org/wiki/Ismaili_Centre,_London",
+    "source_title": "Ismaili Centre, London",
+    "source_chunk_id": "ea0949185f12",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_854e30e58fde",
+    "question": "When was the area segregated?",
+    "ground_truth": "Upon the creation",
+    "source_url": "https://en.wikipedia.org/wiki/Old_Location",
+    "source_title": "Old Location",
+    "source_chunk_id": "854e30e58fde",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_4dbbde4bbfed",
+    "question": "Which event happened first, Nexters underwent a rebranding, renaming the Facebook and browser version to Hero Wars: Dominion Era and the mobile version to Hero Wars: Alliance?",
+    "ground_truth": "Nexters underwent",
+    "source_url": "https://en.wikipedia.org/wiki/GDEV",
+    "source_title": "GDEV",
+    "source_chunk_id": "4dbbde4bbfed",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_869a69c053d1",
+    "question": "Who was the first person to speak out against nationalism?",
+    "ground_truth": "Alexander Patch",
+    "source_url": "https://en.wikipedia.org/wiki/November_1945",
+    "source_title": "November 1945",
+    "source_chunk_id": "869a69c053d1",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_9f7845dab6bf",
+    "question": "When was Cangjie released?",
+    "ground_truth": "on July 30, 2025",
+    "source_url": "https://en.wikipedia.org/wiki/Cangjie_(programming_language)",
+    "source_title": "Cangjie (programming language)",
+    "source_chunk_id": "9f7845dab6bf",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_bf8248c85791",
+    "question": "What team did Brawl play in the 1960 NCAA tournament?",
+    "ground_truth": "12 New York",
+    "source_url": "https://en.wikipedia.org/wiki/West_Virginia_Mountaineers_men%27s_basketball",
+    "source_title": "West Virginia Mountaineers men's basketball",
+    "source_chunk_id": "bf8248c85791",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_c00f3f88ed10",
+    "question": "How many serial numbers are there in the 1301 Comp Pro?",
+    "ground_truth": "serial number",
+    "source_url": "https://en.wikipedia.org/wiki/Beretta_1301",
+    "source_title": "Beretta 1301",
+    "source_chunk_id": "c00f3f88ed10",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_403b76941746",
+    "question": "How long did Destra Corporation exist?",
+    "ground_truth": "over three years",
+    "source_url": "https://en.wikipedia.org/wiki/Rajon_Music_Group",
+    "source_title": "Rajon Music Group",
+    "source_chunk_id": "403b76941746",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_88d2c70b2712",
+    "question": "What is the name of the card that Gai uses to transform into Hurricane Slash?",
+    "ground_truth": "Ultra Fusion Card",
+    "source_url": "https://en.wikipedia.org/wiki/Ultraman_Zero",
+    "source_title": "Ultraman Zero",
+    "source_chunk_id": "88d2c70b2712",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_236254cdedec",
+    "question": "What does the shield on the left arm grant Zero?",
+    "ground_truth": "the Ultimate Zero Sword",
+    "source_url": "https://en.wikipedia.org/wiki/Ultraman_Zero",
+    "source_title": "Ultraman Zero",
+    "source_chunk_id": "236254cdedec",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_f37512f5f8e8",
+    "question": "What is the name of a plant that is native to the Great Plains?",
+    "ground_truth": "Tenpetal blazingstar",
+    "source_url": "https://en.wikipedia.org/wiki/Mentzelia_decapetala",
+    "source_title": "Mentzelia decapetala",
+    "source_chunk_id": "f37512f5f8e8",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_1d87b293171b",
+    "question": "What song was written by Amy Ray and Kaia Wilson?",
+    "ground_truth": "Measure of Me",
+    "source_url": "https://en.wikipedia.org/wiki/Stag_(Amy_Ray_album)",
+    "source_title": "Stag (Amy Ray album)",
+    "source_chunk_id": "1d87b293171b",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_c64834df31ce",
+    "question": "What is Tomb of The Lost Queen?",
+    "ground_truth": "the 26th installment",
+    "source_url": "https://en.wikipedia.org/wiki/Nancy_Drew:_Tomb_of_the_Lost_Queen",
+    "source_title": "Nancy Drew: Tomb of the Lost Queen",
+    "source_chunk_id": "c64834df31ce",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_ddbdcab6bb58",
+    "question": "What is the name of a field experiment study?",
+    "ground_truth": "study by Milgram",
+    "source_url": "https://en.wikipedia.org/wiki/Observational_methods_in_psychology",
+    "source_title": "Observational methods in psychology",
+    "source_chunk_id": "ddbdcab6bb58",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_cfcba5a3528c",
+    "question": "How long did the 43 Club stay in Soho?",
+    "ground_truth": "until the lease ran out in 1967",
+    "source_url": "https://en.wikipedia.org/wiki/Soho",
+    "source_title": "Soho",
+    "source_chunk_id": "cfcba5a3528c",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_2628b101dfbe",
+    "question": "What was the most visited core browser game in September?",
+    "ground_truth": "Hero Wars",
+    "source_url": "https://en.wikipedia.org/wiki/GDEV",
+    "source_title": "GDEV",
+    "source_chunk_id": "2628b101dfbe",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_4377f5dc069d",
+    "question": "Who was the first person to introduce a bill in the 113th Congress?",
+    "ground_truth": "Ted Cruz",
+    "source_url": "https://en.wikipedia.org/wiki/State_Marriage_Defense_Act",
+    "source_title": "State Marriage Defense Act",
+    "source_chunk_id": "4377f5dc069d",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_9b113b352d95",
+    "question": "What was the name of Gilvalis' nemesis?",
+    "ground_truth": "Galactron armies",
+    "source_url": "https://en.wikipedia.org/wiki/Ultraman_Zero",
+    "source_title": "Ultraman Zero",
+    "source_chunk_id": "9b113b352d95",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_b710b38ecf0f",
+    "question": "How many quarter finals did he reach on the PDC Pro Tour?",
+    "ground_truth": "he reached two",
+    "source_url": "https://en.wikipedia.org/wiki/Lionel_Sams",
+    "source_title": "Lionel Sams",
+    "source_chunk_id": "b710b38ecf0f",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_6e5e407ac5dd",
+    "question": "Who signed the Document on Human Fraternity for World Peace and Living Together?",
+    "ground_truth": "Pope Francis, head of",
+    "source_url": "https://en.wikipedia.org/wiki/Higher_Committee_of_Human_Fraternity",
+    "source_title": "Higher Committee of Human Fraternity",
+    "source_chunk_id": "6e5e407ac5dd",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_553d952bfa25",
+    "question": "How did Boswell's films differ?",
+    "ground_truth": "He also clarified that the film is in no way entirely",
+    "source_url": "https://en.wikipedia.org/wiki/Timelapse_of_the_Future",
+    "source_title": "Timelapse of the Future",
+    "source_chunk_id": "553d952bfa25",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_3880cefd1b7c",
+    "question": "What does the medial patellar ligament latch over?",
+    "ground_truth": "an enlargement on the femoral",
+    "source_url": "https://en.wikipedia.org/wiki/Stay_apparatus",
+    "source_title": "Stay apparatus",
+    "source_chunk_id": "3880cefd1b7c",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_01481c260809",
+    "question": "Who married Eugénie Alphonsine Courtignon in 1882?",
+    "ground_truth": "Louis Monziès",
+    "source_url": "https://en.wikipedia.org/wiki/Louis_Monzies",
+    "source_title": "Louis Monzies",
+    "source_chunk_id": "01481c260809",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_44b395fa238e",
+    "question": "How long did it take for Tanzania to comply with the HIPC initiative?",
+    "ground_truth": "a shorter contract",
+    "source_url": "https://en.wikipedia.org/wiki/Water_privatisation_in_Dar_es_Salaam",
+    "source_title": "Water privatisation in Dar es Salaam",
+    "source_chunk_id": "44b395fa238e",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_17afa8e8475f",
+    "question": "How many clans were there?",
+    "ground_truth": "Mizuno and Matsudaira",
+    "source_url": "https://en.wikipedia.org/wiki/Mizuno_clan",
+    "source_title": "Mizuno clan",
+    "source_chunk_id": "17afa8e8475f",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_688ebedf54cf",
+    "question": "When was the 2014 Gay Games held?",
+    "ground_truth": "from August 9 to August 16, 2014",
+    "source_url": "https://en.wikipedia.org/wiki/2014_Gay_Games",
+    "source_title": "2014 Gay Games",
+    "source_chunk_id": "688ebedf54cf",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_a17a4026ec0a",
+    "question": "What was the name of Lord Vaikundar?",
+    "ground_truth": "Lord Vaikundar",
+    "source_url": "https://en.wikipedia.org/wiki/Muthiri_kinaru",
+    "source_title": "Muthiri kinaru",
+    "source_chunk_id": "a17a4026ec0a",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_1bd1a47c8857",
+    "question": "Who won the 2005 Austrian Ladies Open?",
+    "ground_truth": "Federica Piovano",
+    "source_url": "https://en.wikipedia.org/wiki/Federica_Piovano",
+    "source_title": "Federica Piovano",
+    "source_chunk_id": "1bd1a47c8857",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_eda197756e0e",
+    "question": "How long does it take for a corset piercing to heal?",
+    "ground_truth": "It is possible",
+    "source_url": "https://en.wikipedia.org/wiki/Corset_piercing",
+    "source_title": "Corset piercing",
+    "source_chunk_id": "eda197756e0e",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_cd1dd8fb2812",
+    "question": "What did Zebra do after he saw a black mamba?",
+    "ground_truth": "turned back",
+    "source_url": "https://en.wikipedia.org/wiki/African_wild_dog",
+    "source_title": "African wild dog",
+    "source_chunk_id": "cd1dd8fb2812",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_e8e54447fb0f",
+    "question": "Who wore a maniple and also wore a humeral veil while holding the paten from the Offertory?",
+    "ground_truth": "Saint Peter",
+    "source_url": "https://en.wikipedia.org/wiki/Subdeacon",
+    "source_title": "Subdeacon",
+    "source_chunk_id": "e8e54447fb0f",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_bbc1bf625eb0",
+    "question": "Who was the first running back to be drafted by the Buccaneers?",
+    "ground_truth": "David McCarty",
+    "source_url": "https://en.wikipedia.org/wiki/David_McCarty_(American_football)",
+    "source_title": "David McCarty (American football)",
+    "source_chunk_id": "bbc1bf625eb0",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_90008c11c402",
+    "question": "How long has Estarellas been a composer?",
+    "ground_truth": "over time",
+    "source_url": "https://en.wikipedia.org/wiki/Gabriel_Estarellas",
+    "source_title": "Gabriel Estarellas",
+    "source_chunk_id": "90008c11c402",
+    "question_type": "factual"
+  },
+  {
+    "id": "factual_7b529c6fb407",
+    "question": "How many plays did Aubrey Hammond design?",
+    "ground_truth": "List of plays featuring scenery",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_works_by_Aubrey_Hammond",
+    "source_title": "List of works by Aubrey Hammond",
+    "source_chunk_id": "7b529c6fb407",
+    "question_type": "factual"
+  },
+  {
+    "id": "inferential_16c8c3ff552b",
+    "question": "How many members are there in Play?",
+    "ground_truth": "There are 7",
+    "source_url": "https://en.wikipedia.org/wiki/Play_(Mexican_band)",
+    "source_title": "Play (Mexican band)",
+    "source_chunk_id": "16c8c3ff552b",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_f88e09ce6a5c",
+    "question": "Why do police have to keep recordable offences?",
+    "ground_truth": "A recordable offence is any offence in England",
+    "source_url": "https://en.wikipedia.org/wiki/Recordable_offence",
+    "source_title": "Recordable offence",
+    "source_chunk_id": "f88e09ce6a5c",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_3856a8227c41",
+    "question": "How do you know if a tree has been split?",
+    "ground_truth": "crotch The section",
+    "source_url": "https://en.wikipedia.org/wiki/Glossary_of_woodworking",
+    "source_title": "Glossary of woodworking",
+    "source_chunk_id": "3856a8227c41",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_2b98e20eddae",
+    "question": "Why did the ECB agree that gold should re?",
+    "ground_truth": "the 11 national central banks of nations",
+    "source_url": "https://en.wikipedia.org/wiki/Washington_Agreement_on_Gold",
+    "source_title": "Washington Agreement on Gold",
+    "source_chunk_id": "2b98e20eddae",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_ab4218ca17f3",
+    "question": "Why is eutrophication a very serious environmental hazard?",
+    "ground_truth": "Due to lack of oxygen, all aquatic life forms ranging",
+    "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_cleaning_products",
+    "source_title": "Environmental impact of cleaning products",
+    "source_chunk_id": "ab4218ca17f3",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_e591cb9fa609",
+    "question": "How do I know if a shearwater is a manx shearwater or a Balearic shearwater?",
+    "ground_truth": "A manx shearwater Puffinus puffinus",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_birds_of_Metropolitan_France",
+    "source_title": "List of birds of Metropolitan France",
+    "source_chunk_id": "e591cb9fa609",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_111ba979718e",
+    "question": "How long does the Urrahubullu last?",
+    "ground_truth": "The canonical version extends to 24 tablets",
+    "source_url": "https://en.wikipedia.org/wiki/Urra%3Dhubullu",
+    "source_title": "Urra=hubullu",
+    "source_chunk_id": "111ba979718e",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_f8f5441c88ff",
+    "question": "How did Alexander Vustin die?",
+    "ground_truth": "of Coronavirus Complication",
+    "source_url": "https://en.wikipedia.org/wiki/The_Devil_in_Love_(opera)",
+    "source_title": "The Devil in Love (opera)",
+    "source_chunk_id": "f8f5441c88ff",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_f57dcb1e5263",
+    "question": "Why did Yu defused the tension by being humble with Yu?",
+    "ground_truth": "Yu often submitted reports criticizing Guo",
+    "source_url": "https://en.wikipedia.org/wiki/Yu_Chao%27en",
+    "source_title": "Yu Chao'en",
+    "source_chunk_id": "f57dcb1e5263",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_66adccc7f314",
+    "question": "Why did the OCA endorse Gordon Smith?",
+    "ground_truth": "Critics faulted Smith for failing",
+    "source_url": "https://en.wikipedia.org/wiki/Oregon_Citizens_Alliance",
+    "source_title": "Oregon Citizens Alliance",
+    "source_chunk_id": "66adccc7f314",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_27a090240885",
+    "question": "Why did Neel attend La Salle High School?",
+    "ground_truth": "Neel led La Salle to",
+    "source_url": "https://en.wikipedia.org/wiki/Brandon_Neel",
+    "source_title": "Brandon Neel",
+    "source_chunk_id": "27a090240885",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_6333cc263308",
+    "question": "How did the paper protest the Vietnam War?",
+    "ground_truth": "it published uncensored news",
+    "source_url": "https://en.wikipedia.org/wiki/NOLA_Express",
+    "source_title": "NOLA Express",
+    "source_chunk_id": "6333cc263308",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_a87e8caf753a",
+    "question": "How did Borgström end his career?",
+    "ground_truth": "Borgström agreed to a two-year, 2 million contract",
+    "source_url": "https://en.wikipedia.org/wiki/Henrik_Borgstr%C3%B6m",
+    "source_title": "Henrik Borgström",
+    "source_chunk_id": "a87e8caf753a",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_6fd0cc12a852",
+    "question": "Why is Nexters Studio headquartered in Limassol?",
+    "ground_truth": "It operates offices in Cyprus, Armenia, and Kazakhstan",
+    "source_url": "https://en.wikipedia.org/wiki/GDEV",
+    "source_title": "GDEV",
+    "source_chunk_id": "6fd0cc12a852",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_cd9378d4f19a",
+    "question": "How does I-610 connect to I-10?",
+    "ground_truth": "exit 230 as it crosses",
+    "source_url": "https://en.wikipedia.org/wiki/Interstate_610_(Louisiana)",
+    "source_title": "Interstate 610 (Louisiana)",
+    "source_chunk_id": "cd9378d4f19a",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_c3019b277e9c",
+    "question": "How did Makino win the Team Dandelion Championship?",
+    "ground_truth": "partnership with Ohta",
+    "source_url": "https://en.wikipedia.org/wiki/2024_Super_Formula_Championship",
+    "source_title": "2024 Super Formula Championship",
+    "source_chunk_id": "c3019b277e9c",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_20af2f27141d",
+    "question": "How many people are there in Richmond Hill?",
+    "ground_truth": "The Richmond Hill Count",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_synagogues_in_the_Greater_Toronto_Area",
+    "source_title": "List of synagogues in the Greater Toronto Area",
+    "source_chunk_id": "20af2f27141d",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_e822a05bbaf5",
+    "question": "How does social media influence the way people interact?",
+    "ground_truth": "Usage and Impact",
+    "source_url": "https://en.wikipedia.org/wiki/Fake_nude_photography",
+    "source_title": "Fake nude photography",
+    "source_chunk_id": "e822a05bbaf5",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_5e8abe7c40a9",
+    "question": "How long did Braley serve as scout for Hamilton Tiger-Cat?",
+    "ground_truth": "2008 to June 2013",
+    "source_url": "https://en.wikipedia.org/wiki/Mike_McCarthy_(gridiron_football_executive)",
+    "source_title": "Mike McCarthy (gridiron football executive)",
+    "source_chunk_id": "5e8abe7c40a9",
+    "question_type": "inferential"
+  },
+  {
+    "id": "inferential_d59c5c51aad2",
+    "question": "How many books were published in 1936?",
+    "ground_truth": "The Gay Adventure",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_works_by_Aubrey_Hammond",
+    "source_title": "List of works by Aubrey Hammond",
+    "source_chunk_id": "d59c5c51aad2",
+    "question_type": "inferential"
+  },
+  {
+    "id": "comparative_be7db88360cb_e47805fcb0d5",
+    "question": "Who did Bob Speller run against in the 2004 federal election?",
+    "ground_truth": "Diane Finley",
+    "source_url": "https://en.wikipedia.org/wiki/Schwarzwaldstube_(restaurant)",
+    "source_url_2": "https://en.wikipedia.org/wiki/Bob_Speller",
+    "source_title": "Schwarzwaldstube (restaurant) vs Bob Speller",
+    "source_chunk_id": "be7db88360cb",
+    "source_chunk_id_2": "e47805fcb0d5",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_94c8d1d6c441_fc8315c63205",
+    "question": "How much of Wallington Hundred is in London?",
+    "ground_truth": "The majority of its area has been absorbed",
+    "source_url": "https://en.wikipedia.org/wiki/Surviving_Cliffside",
+    "source_url_2": "https://en.wikipedia.org/wiki/Wallington_Hundred",
+    "source_title": "Surviving Cliffside vs Wallington Hundred",
+    "source_chunk_id": "94c8d1d6c441",
+    "source_chunk_id_2": "fc8315c63205",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_b7f5e0dfa876_cf186ffd8b0d",
+    "question": "Which album was released first, Stag (Amy Ray album) or Stag?",
+    "ground_truth": "Stag (Amy Ray",
+    "source_url": "https://en.wikipedia.org/wiki/Chita_Operations",
+    "source_url_2": "https://en.wikipedia.org/wiki/Stag_(Amy_Ray_album)",
+    "source_title": "Chita Operations vs Stag (Amy Ray album)",
+    "source_chunk_id": "b7f5e0dfa876",
+    "source_chunk_id_2": "cf186ffd8b0d",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_9cd9736620dc_50934eae1fbb",
+    "question": "What is the difference between the two texts?",
+    "ground_truth": "Text 2 (Kitchanga): transplanted laborers",
+    "source_url": "https://en.wikipedia.org/wiki/O._Wayne_Rollins",
+    "source_url_2": "https://en.wikipedia.org/wiki/Kitchanga",
+    "source_title": "O. Wayne Rollins vs Kitchanga",
+    "source_chunk_id": "9cd9736620dc",
+    "source_chunk_id_2": "50934eae1fbb",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_a129c15ce73f_d04b4f1bfe44",
+    "question": "How many tankers does Hong Lam Marine have?",
+    "ground_truth": "fleet of 35",
+    "source_url": "https://en.wikipedia.org/wiki/ARIA_Award_for_Best_Dance_Release",
+    "source_url_2": "https://en.wikipedia.org/wiki/Hong_Lam_Marine",
+    "source_title": "ARIA Award for Best Dance Release vs Hong Lam Marine",
+    "source_chunk_id": "a129c15ce73f",
+    "source_chunk_id_2": "d04b4f1bfe44",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_2777c5cc0e95_39fcedea0b79",
+    "question": "Which novel was published first, Madliena Married Men or The Divorce Party?",
+    "ground_truth": "Madliena Married Men",
+    "source_url": "https://en.wikipedia.org/wiki/Der_T%C3%BCrmer",
+    "source_url_2": "https://en.wikipedia.org/wiki/Gerard_James_Borg",
+    "source_title": "Der Türmer vs Gerard James Borg",
+    "source_chunk_id": "2777c5cc0e95",
+    "source_chunk_id_2": "39fcedea0b79",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_8dc23a7e6ba8_17984e9c022a",
+    "question": "Which song was released first, Kiss My Lips or Kiss My Lip?",
+    "ground_truth": "Kiss My Lips",
+    "source_url": "https://en.wikipedia.org/wiki/Trimeresurus_salazar",
+    "source_url_2": "https://en.wikipedia.org/wiki/Kiss_My_Lips",
+    "source_title": "Trimeresurus salazar vs Kiss My Lips",
+    "source_chunk_id": "8dc23a7e6ba8",
+    "source_chunk_id_2": "17984e9c022a",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_15609eef4f1e_3b7022ba1308",
+    "question": "Which team won the Belgian Cup in 2022?",
+    "ground_truth": "Cercle Brugge",
+    "source_url": "https://en.wikipedia.org/wiki/Jocelyn_Brown",
+    "source_url_2": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Cercle_Brugge_K.S.V._season",
+    "source_title": "Jocelyn Brown vs 2022–23 Cercle Brugge K.S.V. season",
+    "source_chunk_id": "15609eef4f1e",
+    "source_chunk_id_2": "3b7022ba1308",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_75ae7a824452_b202d5b90f9a",
+    "question": "What is the difference between the two films?",
+    "ground_truth": "Happy Endings? is considered an underground film in style",
+    "source_url": "https://en.wikipedia.org/wiki/Happy_Endings%3F",
+    "source_url_2": "https://en.wikipedia.org/wiki/Cumming,_Georgia",
+    "source_title": "Happy Endings? vs Cumming, Georgia",
+    "source_chunk_id": "75ae7a824452",
+    "source_chunk_id_2": "b202d5b90f9a",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_aa9d9c963f06_c58e9518943c",
+    "question": "Who was the unofficial chef of Menachem Begin, Yitzhak Rabin, and Ariel Sharon?",
+    "ground_truth": "Shalom Kadosh",
+    "source_url": "https://en.wikipedia.org/wiki/Ian_Duerden",
+    "source_url_2": "https://en.wikipedia.org/wiki/Shalom_Kadosh",
+    "source_title": "Ian Duerden vs Shalom Kadosh",
+    "source_chunk_id": "aa9d9c963f06",
+    "source_chunk_id_2": "c58e9518943c",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_5f0f1e804a6a_829ca4fbac88",
+    "question": "Where is St. Mary's Catholic Church located?",
+    "ground_truth": "Swormville, New York",
+    "source_url": "https://en.wikipedia.org/wiki/Charlie_Cantor",
+    "source_url_2": "https://en.wikipedia.org/wiki/St._Mary%27s_Church_(Swormville,_New_York)",
+    "source_title": "Charlie Cantor vs St. Mary's Church (Swormville, New York)",
+    "source_chunk_id": "5f0f1e804a6a",
+    "source_chunk_id_2": "829ca4fbac88",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_b81d4e5da56e_0ca6baf6b003",
+    "question": "Which ship had a sizable gap between the bottom of the gun shields and the deck?",
+    "ground_truth": "the Bristols",
+    "source_url": "https://en.wikipedia.org/wiki/New_World_Tour",
+    "source_url_2": "https://en.wikipedia.org/wiki/HMS_Gloucester_(1909)",
+    "source_title": "New World Tour vs HMS Gloucester (1909)",
+    "source_chunk_id": "b81d4e5da56e",
+    "source_chunk_id_2": "0ca6baf6b003",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_461c831c92a1_51973533b402",
+    "question": "What is the name of the person that Schulmann trained?",
+    "ground_truth": "Uriah Hall",
+    "source_url": "https://en.wikipedia.org/wiki/Outline_of_the_Danish_Armed_Forces_at_the_end_of_the_Cold_War",
+    "source_url_2": "https://en.wikipedia.org/wiki/Tiger_Schulmann",
+    "source_title": "Outline of the Danish Armed Forces at the end of the Cold War vs Tiger Schulmann",
+    "source_chunk_id": "461c831c92a1",
+    "source_chunk_id_2": "51973533b402",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_c22c0c591a19_54ba29437b7c",
+    "question": "What is the difference in the age range between Chesler and Chesler?",
+    "ground_truth": "born July 18, 1973",
+    "source_url": "https://en.wikipedia.org/wiki/NASCAR_Cup_Series_at_Riverside_International_Raceway",
+    "source_url_2": "https://en.wikipedia.org/wiki/Elissa_J._Chesler",
+    "source_title": "NASCAR Cup Series at Riverside International Raceway vs Elissa J. Chesler",
+    "source_chunk_id": "c22c0c591a19",
+    "source_chunk_id_2": "54ba29437b7c",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_3e4555bfd557_072f37c71087",
+    "question": "What is the difference between the two texts?",
+    "ground_truth": "Text 2 (Subdeacon): are still employed for members",
+    "source_url": "https://en.wikipedia.org/wiki/Timelapse_of_the_Future",
+    "source_url_2": "https://en.wikipedia.org/wiki/Subdeacon",
+    "source_title": "Timelapse of the Future vs Subdeacon",
+    "source_chunk_id": "3e4555bfd557",
+    "source_chunk_id_2": "072f37c71087",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_3b5a8e6ae840_01c15c2e7f37",
+    "question": "Which hymn was written first, \"Lift High the Cross\" or \"Lift High the Cross\"?",
+    "ground_truth": "\"Lift High the Cross",
+    "source_url": "https://en.wikipedia.org/wiki/David_McCarty_(American_football)",
+    "source_url_2": "https://en.wikipedia.org/wiki/Lift_High_the_Cross",
+    "source_title": "David McCarty (American football) vs Lift High the Cross",
+    "source_chunk_id": "3b5a8e6ae840",
+    "source_chunk_id_2": "01c15c2e7f37",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_acdbc5f1d625_cdc526b338f8",
+    "question": "What was the name of the album that was released in conjunction with the film?",
+    "ground_truth": "The Addams Family",
+    "source_url": "https://en.wikipedia.org/wiki/Satanic_Warmaster",
+    "source_url_2": "https://en.wikipedia.org/wiki/The_Addams_Family_(2019_soundtrack)",
+    "source_title": "Satanic Warmaster vs The Addams Family (2019 soundtrack)",
+    "source_chunk_id": "acdbc5f1d625",
+    "source_chunk_id_2": "cdc526b338f8",
+    "question_type": "comparative"
+  },
+  {
+    "id": "comparative_1871a044ef18_62286b29b146",
+    "question": "What is the difference between the obliques to the right of nn and the obliques to the left of nn?",
+    "ground_truth": "Those obliques occurring before the nn tend to relate closely",
+    "source_url": "https://en.wikipedia.org/wiki/303rd_Tactical_Fighter_Squadron_(JASDF)",
+    "source_url_2": "https://en.wikipedia.org/wiki/Yalunka_language",
+    "source_title": "303rd Tactical Fighter Squadron (JASDF) vs Yalunka language",
+    "source_chunk_id": "1871a044ef18",
+    "source_chunk_id_2": "62286b29b146",
+    "question_type": "comparative"
+  },
+  {
+    "id": "multihop_b202d5b90f9a_f2393fb13c15",
+    "question": "What year was Cumming founded?",
+    "ground_truth": "19591960 Marcus Mashburn Jr., 19571958 George Ingram, 19661970 H. Ford Gravitt, 19702018",
+    "source_url": "https://en.wikipedia.org/wiki/Cumming,_Georgia",
+    "source_title": "Cumming, Georgia",
+    "source_chunk_id": "b202d5b90f9a",
+    "source_chunk_id_2": "f2393fb13c15",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_979c262e973c_888beae30b6c",
+    "question": "Who is Dylan Goran?",
+    "ground_truth": "Dylan Goran (Jeff Parise)",
+    "source_url": "https://en.wikipedia.org/wiki/Hot_Dogs_(Veronica_Mars)",
+    "source_title": "Hot Dogs (Veronica Mars)",
+    "source_chunk_id": "979c262e973c",
+    "source_chunk_id_2": "888beae30b6c",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_407d8d8d2494_5f80fa172fbf",
+    "question": "How long did Baunach belonged to the Lower Franconian district?",
+    "ground_truth": "Until administrative reform",
+    "source_url": "https://en.wikipedia.org/wiki/Baunach",
+    "source_title": "Baunach",
+    "source_chunk_id": "407d8d8d2494",
+    "source_chunk_id_2": "5f80fa172fbf",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_5e349fffb38b_59757b24ef21",
+    "question": "How long had the Mutual of New York (MONY) Building been open?",
+    "ground_truth": "opened in 1911, was demolished in 1972",
+    "source_url": "https://en.wikipedia.org/wiki/Midnight_Cowboy",
+    "source_title": "Midnight Cowboy",
+    "source_chunk_id": "5e349fffb38b",
+    "source_chunk_id_2": "59757b24ef21",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_f408c80117a7_05666ecd5a73",
+    "question": "What year was Swainby part of the district of Hambleton?",
+    "ground_truth": "From 1974 to 2023",
+    "source_url": "https://en.wikipedia.org/wiki/Swainby_with_Allerthorpe",
+    "source_title": "Swainby with Allerthorpe",
+    "source_chunk_id": "f408c80117a7",
+    "source_chunk_id_2": "05666ecd5a73",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_441501148955_dcbe77993851",
+    "question": "Who is the only playable character in the game?",
+    "ground_truth": "Lani Minella",
+    "source_url": "https://en.wikipedia.org/wiki/Nancy_Drew:_Tomb_of_the_Lost_Queen",
+    "source_title": "Nancy Drew: Tomb of the Lost Queen",
+    "source_chunk_id": "441501148955",
+    "source_chunk_id_2": "dcbe77993851",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_c14d36af9086_862a73cf49d4",
+    "question": "Who is Domenico Casalino?",
+    "ground_truth": "Domenico Casalino (Turin, 11 January 1962)",
+    "source_url": "https://en.wikipedia.org/wiki/Domenico_Casalino",
+    "source_title": "Domenico Casalino",
+    "source_chunk_id": "c14d36af9086",
+    "source_chunk_id_2": "862a73cf49d4",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_6b7bbbdfc66d_8bd4aca1d38a",
+    "question": "What type of radio station is KCGL (104.1 FM?",
+    "ground_truth": "classic hits format",
+    "source_url": "https://en.wikipedia.org/wiki/KCGL",
+    "source_title": "KCGL",
+    "source_chunk_id": "6b7bbbdfc66d",
+    "source_chunk_id_2": "8bd4aca1d38a",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_ec332f11138e_f159b6b4a819",
+    "question": "Who won the 2024 Southern Illinois 100?",
+    "ground_truth": "Brent Crews",
+    "source_url": "https://en.wikipedia.org/wiki/2024_Southern_Illinois_100",
+    "source_title": "2024 Southern Illinois 100",
+    "source_chunk_id": "ec332f11138e",
+    "source_chunk_id_2": "f159b6b4a819",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_13011278f36c_2cdf8ebe2341",
+    "question": "Who was born on November 14, 1945?",
+    "ground_truth": "Lawrence Andreasen",
+    "source_url": "https://en.wikipedia.org/wiki/November_1945",
+    "source_title": "November 1945",
+    "source_chunk_id": "13011278f36c",
+    "source_chunk_id_2": "2cdf8ebe2341",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_870cdad7d82e_d799b0b66c5d",
+    "question": "What is the literacy rate of Kangpat Khullen?",
+    "ground_truth": "Male literacy rate stands at 95.45 while female literacy rate",
+    "source_url": "https://en.wikipedia.org/wiki/Kangpat",
+    "source_title": "Kangpat",
+    "source_chunk_id": "870cdad7d82e",
+    "source_chunk_id_2": "d799b0b66c5d",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_8b732bb188fa_0ad9e943987f",
+    "question": "What is f_mu (x )?",
+    "ground_truth": "the real-valued function f",
+    "source_url": "https://en.wikipedia.org/wiki/Tent_map",
+    "source_title": "Tent map",
+    "source_chunk_id": "8b732bb188fa",
+    "source_chunk_id_2": "0ad9e943987f",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_54a3cac0ad76_dc775da90fe3",
+    "question": "How many years after Sega released the Sega Pico was the original game released?",
+    "ground_truth": "In 1994, Sega released the Sega Pico",
+    "source_url": "https://en.wikipedia.org/wiki/Educational_games_in_the_Sonic_the_Hedgehog_series",
+    "source_title": "Educational games in the Sonic the Hedgehog series",
+    "source_chunk_id": "54a3cac0ad76",
+    "source_chunk_id_2": "dc775da90fe3",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_6110cb863b6b_886007dd0c6c",
+    "question": "How many wins did the Cowgirls win in 2007?",
+    "ground_truth": "The Cowgirls continued to see improving results,",
+    "source_url": "https://en.wikipedia.org/wiki/Wyoming_Cowgirls_basketball",
+    "source_title": "Wyoming Cowgirls basketball",
+    "source_chunk_id": "6110cb863b6b",
+    "source_chunk_id_2": "886007dd0c6c",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_5665039d4028_90d50ae09f2b",
+    "question": "How many locomotives were decommissioned before the redesignation?",
+    "ground_truth": "eleven locomotives",
+    "source_url": "https://en.wikipedia.org/wiki/Palatine_P_4",
+    "source_title": "Palatine P 4",
+    "source_chunk_id": "5665039d4028",
+    "source_chunk_id_2": "90d50ae09f2b",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_6b3f83534a73_b9fb1a060c44",
+    "question": "What was the name of FC Dynamo Brest? (Belarus)?",
+    "ground_truth": "FC Dynamo Brest",
+    "source_url": "https://en.wikipedia.org/wiki/FC_Dynamo_Brest",
+    "source_title": "FC Dynamo Brest",
+    "source_chunk_id": "6b3f83534a73",
+    "source_chunk_id_2": "b9fb1a060c44",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_e7deca062cd0_990f1a88ba09",
+    "question": "Who was the accomplice of Mimi Wong?",
+    "ground_truth": "Sim Woh Kum (Chinese",
+    "source_url": "https://en.wikipedia.org/wiki/Sim_Woh_Kum",
+    "source_title": "Sim Woh Kum",
+    "source_chunk_id": "e7deca062cd0",
+    "source_chunk_id_2": "990f1a88ba09",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_17c478741602_cdc526b338f8",
+    "question": "What is the name of the film that The Addams Family (Original Motion Picture Soundtrack) is based on?",
+    "ground_truth": "Charles Addams",
+    "source_url": "https://en.wikipedia.org/wiki/The_Addams_Family_(2019_soundtrack)",
+    "source_title": "The Addams Family (2019 soundtrack)",
+    "source_chunk_id": "17c478741602",
+    "source_chunk_id_2": "cdc526b338f8",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_78053a836c78_854e30e58fde",
+    "question": "How many years did it take for Namibia to receive independence?",
+    "ground_truth": "The Old Location Uprising, as it came to be known,",
+    "source_url": "https://en.wikipedia.org/wiki/Old_Location",
+    "source_title": "Old Location",
+    "source_chunk_id": "78053a836c78",
+    "source_chunk_id_2": "854e30e58fde",
+    "question_type": "multi-hop"
+  },
+  {
+    "id": "multihop_f0cd7df28be2_abf4920de356",
+    "question": "Who won a bronze medal at the Tokyo Olympics in 1964?",
+    "ground_truth": "Soviet Boris Popov",
+    "source_url": "https://en.wikipedia.org/wiki/Soviet_Union_men%27s_Olympic_water_polo_team_records_and_statistics",
+    "source_title": "Soviet Union men's Olympic water polo team records and statistics",
+    "source_chunk_id": "f0cd7df28be2",
+    "source_chunk_id_2": "abf4920de356",
+    "question_type": "multi-hop"
+  }
+]

@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hybrid RAG System - Evaluation Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        h3 { color: #7f8c8d; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #3498db; color: white; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        .metric-card { display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; margin: 10px; border-radius: 10px; min-width: 150px; text-align: center; }
+        .metric-value { font-size: 2em; font-weight: bold; }
+        .metric-label { font-size: 0.9em; opacity: 0.9; }
+        .success { color: #27ae60; }
+        .warning { color: #f39c12; }
+        .error { color: #e74c3c; }
+        .justification { background: #ecf0f1; padding: 15px; border-left: 4px solid #3498db; margin: 15px 0; }
+        img { max-width: 100%; height: auto; margin: 20px 0; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Hybrid RAG System - Evaluation Report</h1>
+        <p><strong>Generated:</strong> 2026-02-02 22:26:14</p>
+        <p><strong>Total Questions Evaluated:</strong> 100</p>
+
+        <h2>📊 Overall Performance Summary</h2>
+        <div style="text-align: center;">
+            <div class="metric-card">
+                <div class="metric-value">0.732</div>
+                <div class="metric-label">MRR (URL-Level)</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.342</div>
+                <div class="metric-label">ROUGE-L F1</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.485</div>
+                <div class="metric-label">Semantic Similarity</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.28s</div>
+                <div class="metric-label">Avg Response Time</div>
+            </div>
+        </div>
+
+        <h2>📐 Metric Justifications</h2>
+
+        <h3>1. MRR (Mean Reciprocal Rank) - Mandatory</h3>
+        <div class="justification">
+            <p><strong>Why Selected:</strong> MRR measures how quickly the system identifies the correct source document at the URL level. In a RAG system, finding the right Wikipedia article is critical for generating accurate answers.</p>
+            <p><strong>Calculation:</strong> MRR = 1/rank, where rank is the position of the first correct URL in retrieved results. If not found, MRR = 0.</p>
+            <p><strong>Interpretation:</strong></p>
+            <ul>
+                <li>MRR = 1.0: Correct URL always ranked first (perfect)</li>
+                <li>MRR = 0.5: Correct URL typically ranked second</li>
+                <li>MRR &lt; 0.2: Retrieval needs significant improvement</li>
+            </ul>
+        </div>
+
+        <h3>2. ROUGE-L - Custom Metric 1</h3>
+        <div class="justification">
+            <p><strong>Why Selected:</strong> ROUGE-L measures the Longest Common Subsequence between generated and reference answers. For Wikipedia-based Q&A, factual accuracy is crucial. ROUGE-L captures whether key phrases appear in the correct order.</p>
+            <p><strong>Calculation:</strong> Uses LCS to compute Precision, Recall, and F1 scores.</p>
+            <p><strong>Interpretation:</strong></p>
+            <ul>
+                <li>F1 &gt; 0.7: Excellent factual overlap</li>
+                <li>F1 0.4-0.7: Good but may miss some facts</li>
+                <li>F1 &lt; 0.4: Poor factual coverage</li>
+            </ul>
+        </div>
+
+        <h3>3. Semantic Similarity - Custom Metric 2</h3>
+        <div class="justification">
+            <p><strong>Why Selected:</strong> Semantic similarity captures meaning preservation even when wording differs. Complements ROUGE-L by catching semantically correct but lexically different answers using the same embedding model (all-MiniLM-L6-v2).</p>
+            <p><strong>Calculation:</strong> Cosine similarity between sentence embeddings of generated and reference answers.</p>
+            <p><strong>Interpretation:</strong></p>
+            <ul>
+                <li>Similarity &gt; 0.8: Answers are semantically equivalent</li>
+                <li>Similarity 0.5-0.8: Related but may differ in details</li>
+                <li>Similarity &lt; 0.5: Significantly different meanings</li>
+            </ul>
+        </div>
+
+        <h2>🔬 Ablation Study: Dense vs Sparse vs Hybrid</h2>
+        <table>
+            <tr>
+                <th>Mode</th>
+                <th>MRR (URL)</th>
+                <th>ROUGE-L F1</th>
+                <th>Semantic Similarity</th>
+                <th>Avg Time (s)</th>
+            </tr>
+    
+            <tr>
+                <td><strong>Dense</strong></td>
+                <td>0.6550</td>
+                <td>0.2867</td>
+                <td>0.4250</td>
+                <td>0.284</td>
+            </tr>
+        
+            <tr>
+                <td><strong>Sparse</strong></td>
+                <td>0.7600</td>
+                <td>0.3358</td>
+                <td>0.4818</td>
+                <td>0.261</td>
+            </tr>
+        
+            <tr>
+                <td><strong>Hybrid</strong></td>
+                <td>0.7317</td>
+                <td>0.3422</td>
+                <td>0.4850</td>
+                <td>0.278</td>
+            </tr>
+        
+        </table>
+
+        <h2>❌ Error Analysis</h2>
+        <table>
+            <tr>
+                <th>Category</th>
+                <th>Count</th>
+                <th>Percentage</th>
+            </tr>
+            <tr class="success">
+                <td>✓ Success</td>
+                <td>31</td>
+                <td>31.0%</td>
+            </tr>
+            <tr class="warning">
+                <td>~ Partial Success</td>
+                <td>8</td>
+                <td>8.0%</td>
+            </tr>
+            <tr class="error">
+                <td>✗ Retrieval Failures</td>
+                <td>21</td>
+                <td>21.0%</td>
+            </tr>
+            <tr class="error">
+                <td>✗ Generation Failures</td>
+                <td>35</td>
+                <td>35.0%</td>
+            </tr>
+        </table>
+
+        <h2>📈 Visualizations</h2>
+        <img src="evaluation_visualizations.png" alt="Evaluation Visualizations">
+        <img src="error_analysis.png" alt="Error Analysis">
+
+        <h2>📋 Sample Results</h2>
+        <table>
+            <tr>
+                <th>Question ID</th>
+                <th>Question</th>
+                <th>MRR</th>
+                <th>ROUGE-L F1</th>
+                <th>Sem. Sim.</th>
+                <th>Time (s)</th>
+            </tr>
+    
+            <tr>
+                <td>factual_...</td>
+                <td>How many lb is the middleweight division?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.540</td>
+                <td>0.25</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>How old was Thomas De Quincey?...</td>
+                <td>0.500</td>
+                <td>0.000</td>
+                <td>0.947</td>
+                <td>0.21</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Who launched CapGeek?...</td>
+                <td>1.000</td>
+                <td>0.500</td>
+                <td>0.897</td>
+                <td>0.18</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>When was the first municipal building on the site?...</td>
+                <td>0.333</td>
+                <td>0.000</td>
+                <td>0.412</td>
+                <td>0.16</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Which happened first, Poland Street being destroye...</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>0.30</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Where is Clepsicosma iridia found?...</td>
+                <td>1.000</td>
+                <td>0.571</td>
+                <td>0.542</td>
+                <td>0.22</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is the name of linseed oil?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.103</td>
+                <td>0.18</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>How old was Trahan when he moved to Nashville?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.947</td>
+                <td>0.30</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What year was Wiig born?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.182</td>
+                <td>0.16</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Where is the Arena Football team located?...</td>
+                <td>0.000</td>
+                <td>0.000</td>
+                <td>0.258</td>
+                <td>0.34</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Which event whose own name paid homage to the popu...</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>0.44</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Who wrote Versus?...</td>
+                <td>0.333</td>
+                <td>0.000</td>
+                <td>0.181</td>
+                <td>0.51</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Jackson has been vocal in pursuit?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.159</td>
+                <td>0.25</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>How many seats did Coalicion Canaria have?...</td>
+                <td>1.000</td>
+                <td>0.667</td>
+                <td>0.591</td>
+                <td>0.24</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>How did Proudfoot die?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.204</td>
+                <td>0.17</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What was the name of ABS-CBN soap opera?...</td>
+                <td>1.000</td>
+                <td>0.800</td>
+                <td>0.836</td>
+                <td>0.35</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Who lost in the 2014 World Championship?...</td>
+                <td>1.000</td>
+                <td>0.857</td>
+                <td>0.785</td>
+                <td>0.60</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is the name of the journal that publishes Pub...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.395</td>
+                <td>0.14</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>She toured in the United States and Canada, mostly...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.348</td>
+                <td>0.28</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Who is the protagonist of the TV series MASH, Hawk...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.220</td>
+                <td>0.34</td>
+            </tr>
+        
+        </table>
+
+        <hr>
+        <p style="text-align: center; color: #7f8c8d;">Hybrid RAG System - BITS Pilani Conversational AI Assignment 2</p>
+    </div>
+</body>
+</html>
+    

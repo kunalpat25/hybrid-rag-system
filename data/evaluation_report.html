@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hybrid RAG System - Evaluation Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        h3 { color: #7f8c8d; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #3498db; color: white; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        .metric-card { display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; margin: 10px; border-radius: 10px; min-width: 150px; text-align: center; }
+        .metric-value { font-size: 2em; font-weight: bold; }
+        .metric-label { font-size: 0.9em; opacity: 0.9; }
+        .success { color: #27ae60; }
+        .warning { color: #f39c12; }
+        .error { color: #e74c3c; }
+        .justification { background: #ecf0f1; padding: 15px; border-left: 4px solid #3498db; margin: 15px 0; }
+        img { max-width: 100%; height: auto; margin: 20px 0; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Hybrid RAG System - Evaluation Report</h1>
+        <p><strong>Generated:</strong> 2026-02-02 22:46:26</p>
+        <p><strong>Total Questions Evaluated:</strong> 98</p>
+
+        <h2>📊 Overall Performance Summary</h2>
+        <div style="text-align: center;">
+            <div class="metric-card">
+                <div class="metric-value">0.747</div>
+                <div class="metric-label">MRR (URL-Level)</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.325</div>
+                <div class="metric-label">ROUGE-L F1</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.460</div>
+                <div class="metric-label">Semantic Similarity</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.29s</div>
+                <div class="metric-label">Avg Response Time</div>
+            </div>
+        </div>
+
+        <h2>📐 Metric Justifications</h2>
+
+        <h3>1. MRR (Mean Reciprocal Rank) - Mandatory</h3>
+        <div class="justification">
+            <p><strong>Why Selected:</strong> MRR measures how quickly the system identifies the correct source document at the URL level. In a RAG system, finding the right Wikipedia article is critical for generating accurate answers.</p>
+            <p><strong>Calculation:</strong> MRR = 1/rank, where rank is the position of the first correct URL in retrieved results. If not found, MRR = 0.</p>
+            <p><strong>Interpretation:</strong></p>
+            <ul>
+                <li>MRR = 1.0: Correct URL always ranked first (perfect)</li>
+                <li>MRR = 0.5: Correct URL typically ranked second</li>
+                <li>MRR &lt; 0.2: Retrieval needs significant improvement</li>
+            </ul>
+        </div>
+
+        <h3>2. ROUGE-L - Custom Metric 1</h3>
+        <div class="justification">
+            <p><strong>Why Selected:</strong> ROUGE-L measures the Longest Common Subsequence between generated and reference answers. For Wikipedia-based Q&A, factual accuracy is crucial. ROUGE-L captures whether key phrases appear in the correct order.</p>
+            <p><strong>Calculation:</strong> Uses LCS to compute Precision, Recall, and F1 scores.</p>
+            <p><strong>Interpretation:</strong></p>
+            <ul>
+                <li>F1 &gt; 0.7: Excellent factual overlap</li>
+                <li>F1 0.4-0.7: Good but may miss some facts</li>
+                <li>F1 &lt; 0.4: Poor factual coverage</li>
+            </ul>
+        </div>
+
+        <h3>3. Semantic Similarity - Custom Metric 2</h3>
+        <div class="justification">
+            <p><strong>Why Selected:</strong> Semantic similarity captures meaning preservation even when wording differs. Complements ROUGE-L by catching semantically correct but lexically different answers using the same embedding model (all-MiniLM-L6-v2).</p>
+            <p><strong>Calculation:</strong> Cosine similarity between sentence embeddings of generated and reference answers.</p>
+            <p><strong>Interpretation:</strong></p>
+            <ul>
+                <li>Similarity &gt; 0.8: Answers are semantically equivalent</li>
+                <li>Similarity 0.5-0.8: Related but may differ in details</li>
+                <li>Similarity &lt; 0.5: Significantly different meanings</li>
+            </ul>
+        </div>
+
+        <h2>🔬 Ablation Study: Dense vs Sparse vs Hybrid</h2>
+        <table>
+            <tr>
+                <th>Mode</th>
+                <th>MRR (URL)</th>
+                <th>ROUGE-L F1</th>
+                <th>Semantic Similarity</th>
+                <th>Avg Time (s)</th>
+            </tr>
+    
+            <tr>
+                <td><strong>Dense</strong></td>
+                <td>0.6888</td>
+                <td>0.3206</td>
+                <td>0.4629</td>
+                <td>0.291</td>
+            </tr>
+        
+            <tr>
+                <td><strong>Sparse</strong></td>
+                <td>0.7823</td>
+                <td>0.4214</td>
+                <td>0.5466</td>
+                <td>0.292</td>
+            </tr>
+        
+            <tr>
+                <td><strong>Hybrid</strong></td>
+                <td>0.7466</td>
+                <td>0.3251</td>
+                <td>0.4596</td>
+                <td>0.292</td>
+            </tr>
+        
+        </table>
+
+        <h2>❌ Error Analysis</h2>
+        <table>
+            <tr>
+                <th>Category</th>
+                <th>Count</th>
+                <th>Percentage</th>
+            </tr>
+            <tr class="success">
+                <td>✓ Success</td>
+                <td>26</td>
+                <td>26.5%</td>
+            </tr>
+            <tr class="warning">
+                <td>~ Partial Success</td>
+                <td>3</td>
+                <td>3.1%</td>
+            </tr>
+            <tr class="error">
+                <td>✗ Retrieval Failures</td>
+                <td>21</td>
+                <td>21.4%</td>
+            </tr>
+            <tr class="error">
+                <td>✗ Generation Failures</td>
+                <td>42</td>
+                <td>42.9%</td>
+            </tr>
+        </table>
+
+        <h2>📈 Visualizations</h2>
+        <img src="evaluation_visualizations.png" alt="Evaluation Visualizations">
+        <img src="error_analysis.png" alt="Error Analysis">
+
+        <h2>📋 Sample Results</h2>
+        <table>
+            <tr>
+                <th>Question ID</th>
+                <th>Question</th>
+                <th>MRR</th>
+                <th>ROUGE-L F1</th>
+                <th>Sem. Sim.</th>
+                <th>Time (s)</th>
+            </tr>
+    
+            <tr>
+                <td>factual_...</td>
+                <td>How is a pop-up window created?...</td>
+                <td>1.000</td>
+                <td>0.286</td>
+                <td>0.558</td>
+                <td>0.13</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is the name of a group of wild dogs?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.095</td>
+                <td>0.27</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Who wrote the song "Reaching Higher"?...</td>
+                <td>0.500</td>
+                <td>0.000</td>
+                <td>0.063</td>
+                <td>0.25</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is the term cowboy pop used for?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.311</td>
+                <td>0.38</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>When was Wiig's paternal grandfather?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.213</td>
+                <td>0.15</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is GURPS The Prisoner?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.084</td>
+                <td>0.24</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>How long did it take to build seven houses on the ...</td>
+                <td>0.500</td>
+                <td>0.000</td>
+                <td>0.056</td>
+                <td>0.13</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>When was the area segregated?...</td>
+                <td>1.000</td>
+                <td>0.857</td>
+                <td>0.940</td>
+                <td>0.22</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Which event happened first, Nexters underwent a re...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.241</td>
+                <td>0.16</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>Who was the first person to speak out against nati...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.268</td>
+                <td>0.44</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>When was Cangjie released?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.791</td>
+                <td>0.40</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What team did Brawl play in the 1960 NCAA tourname...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.261</td>
+                <td>0.19</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>How many serial numbers are there in the 1301 Comp...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.134</td>
+                <td>0.13</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>How long did Destra Corporation exist?...</td>
+                <td>1.000</td>
+                <td>0.400</td>
+                <td>0.880</td>
+                <td>0.29</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is the name of the card that Gai uses to tran...</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>0.33</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What does the shield on the left arm grant Zero?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.185</td>
+                <td>0.37</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is the name of a plant that is native to the ...</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>0.23</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What song was written by Amy Ray and Kaia Wilson?...</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>1.000</td>
+                <td>0.24</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is Tomb of The Lost Queen?...</td>
+                <td>1.000</td>
+                <td>0.400</td>
+                <td>0.524</td>
+                <td>0.44</td>
+            </tr>
+        
+            <tr>
+                <td>factual_...</td>
+                <td>What is the name of a field experiment study?...</td>
+                <td>1.000</td>
+                <td>0.000</td>
+                <td>0.266</td>
+                <td>0.23</td>
+            </tr>
+        
+        </table>
+
+        <hr>
+        <p style="text-align: center; color: #7f8c8d;">Hybrid RAG System - BITS Pilani Conversational AI Assignment 2</p>
+    </div>
+</body>
+</html>
+    
